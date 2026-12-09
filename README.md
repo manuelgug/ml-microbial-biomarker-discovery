@@ -1,5 +1,6 @@
 # ml-microbial-biomarker-discovery
 
+[![CI](https://github.com/manuelgug/ml-microbial-biomarker-discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/manuelgug/ml-microbial-biomarker-discovery/actions/workflows/ci.yml)
 ![Nextflow](https://img.shields.io/badge/nextflow-%E2%89%A525.04-23aa62)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
