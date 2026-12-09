@@ -1,0 +1,24 @@
+label	taxon	role	n_max	include	min_completeness	max_contamination
+L_monocytogenes	Listeria monocytogenes	target	160	GCF_000196035.1,GCF_000008285.1,GCF_000021185.1		
+L_innocua	Listeria innocua	near_neighbour	50	GCF_000195795.1		
+L_marthii	Listeria marthii	near_neighbour	15			
+L_cossartiae	Listeria cossartiae	near_neighbour	15			
+L_farberi	Listeria farberi	near_neighbour	5			
+L_immobilis	Listeria immobilis	near_neighbour	5			
+L_welshimeri	Listeria welshimeri	near_neighbour	15			
+L_seeligeri	Listeria seeligeri	near_neighbour	15			
+L_ivanovii	Listeria ivanovii	near_neighbour	15			
+L_grayi	Listeria grayi	near_neighbour	5		80	16
+L_booriae	Listeria booriae	near_neighbour	5		80	16
+L_newyorkensis	Listeria newyorkensis	near_neighbour	5		80	16
+L_fleischmannii	Listeria fleischmannii	near_neighbour	5		80	16
+L_rocourtiae	Listeria rocourtiae	near_neighbour	5		80	16
+L_aquatica	Listeria aquatica	near_neighbour	5		80	16
+Brochothrix_thermosphacta	Brochothrix thermosphacta	background	5			
+Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	background	5		94	15
+Enterococcus_faecalis	Enterococcus faecalis	background	5			
+Bacillus_cereus	Bacillus cereus	background	5			
+Staphylococcus_aureus	Staphylococcus aureus	background	5			
+Latilactobacillus_sakei	Latilactobacillus sakei	background	5		94	10
+Lactococcus_lactis	Lactococcus lactis	background	5			
+Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum	background	5			

@@ -1,0 +1,359 @@
+accession	label	role	organism	strain	level	n_contigs	contig_n50	genome_size	gc	checkm_completeness	checkm_contamination	ani_status	ani_best	country	isolation_source	collection_date
+GCF_000196035.1	L_monocytogenes	target	Listeria monocytogenes EGD-e	EGD-e	Complete Genome	1	2944528	2944528	38.0	98.58	0.32	species_match	98.93			
+GCF_000008285.1	L_monocytogenes	target	Listeria monocytogenes serotype 4b str. F2365	4b F2365	Complete Genome	1	2905187	2905187	38.0	98.8	0.32	species_match	99.51			
+GCF_000021185.1	L_monocytogenes	target	Listeria monocytogenes HCC23	HCC23	Complete Genome	1	2976212	2976212	38.0	98.12	0.32	species_match	98.57			
+GCF_000168635.2	L_monocytogenes	target	Listeria monocytogenes J0161	J0161	Complete Genome	1	3000464	3000464	38.0	99.23	0.32	species_match	98.65	missing	missing	
+GCF_000438745.2	L_monocytogenes	target	Listeria monocytogenes	J1926	Complete Genome	2	2953708	3009511	38.0	98.87	0.46	species_match	99.44	USA	food	2002
+GCF_000513595.1	L_monocytogenes	target	Listeria monocytogenes serotype 1/2a str. 08-6569	08-6569	Complete Genome	1	3032624	3032624	38.0	99.13	0.32	species_match	98.93	Canada	food processing	2008
+GCF_000726025.1	L_monocytogenes	target	Listeria monocytogenes	FSL L4-0396	Contig	19	535029	3068274	38.0	99.1	0.41	species_match	98.94	USA	Food Associated Environment	2002-12-16
+GCF_000726125.1	L_monocytogenes	target	Listeria monocytogenes	FSL R8-5088	Contig	20	508200	3094716	38.0	99.17	0.62	species_match	99.46	USA	retail deli	2010-04-15
+GCF_000726845.1	L_monocytogenes	target	Listeria monocytogenes	FSL R8-6037	Contig	29	515616	3105395	38.0	98.89	0.68	species_match	99.45	USA	retail deli	2010-08-24
+GCF_000727145.1	L_monocytogenes	target	Listeria monocytogenes	FSL R8-5975	Contig	23	515462	3098160	37.5	98.7	0.75	species_match	99.44	USA	retail deli	2010-08-24
+GCF_000727305.1	L_monocytogenes	target	Listeria monocytogenes	FSL R8-6112	Contig	27	508200	3125087	38.0	98.75	0.62	species_match	99.46	USA	retail deli	2010-09-07
+GCF_000728205.1	L_monocytogenes	target	Listeria monocytogenes	FSL R8-7097	Contig	27	515462	3100925	37.5	98.7	0.75	species_match	99.44	USA	retail deli	2010-11-10
+GCF_001658415.1	L_monocytogenes	target	Listeria monocytogenes	UCDL175	Scaffold	21	435670	3020537	38.0	99.04	0.41	species_match	98.83	United Kingdom	meat environment	2012
+GCF_001751535.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN002265	Scaffold	21	423810	2945010	38.0	99.05	0.39	species_match	98.65	missing	environment	not collected
+GCF_001759385.1	L_monocytogenes	target	Listeria monocytogenes	BCW_2991	Scaffold	30	353489	3007415	38.0	98.89	0.52	species_match	99.44	missing	missing	not collected
+GCF_001759945.1	L_monocytogenes	target	Listeria monocytogenes	NRRL B-33221	Scaffold	24	496611	2894162	38.0	99.17	0.32	species_match	99.49	missing	missing	missing
+GCF_001760105.1	L_monocytogenes	target	Listeria monocytogenes	NRRL B-33368	Scaffold	15	501234	2905480	38.0	97.95	0.5	species_match	98.66	missing	4 days old, lung, liver and kidney sample	2003-04-10
+GCF_001760895.1	L_monocytogenes	target	Listeria monocytogenes	NRRL B-33600	Scaffold	28	354715	2940820	38.0	99.08	0.32	species_match	99.49	USA	missing	2005-02-11
+GCF_001827935.1	L_monocytogenes	target	Listeria monocytogenes	BCW_4774	Scaffold	34	444207	2939871	38.0	99.14	0.32	species_match	98.92	missing	missing	not collected
+GCF_002027935.1	L_monocytogenes	target	Listeria monocytogenes	MQ140029	Contig	8	1499927	2915573	38.0	99.1	0.32	species_match	99.99	Ireland	blood	2014
+GCF_002132135.1	L_monocytogenes	target	Listeria monocytogenes	MOD1_LS998	Scaffold	14	520770	2910785	38.0	99.17	0.32	species_match	99.48	USA	white peach	2014-07-31
+GCF_002213605.1	L_monocytogenes	target	Listeria monocytogenes serotype 1/2a str. 08-7374	08-7374	Complete Genome	1	2999326	2999326	38.0	99.13	0.32	species_match	98.93	Canada	meat	2008
+GCF_002222685.1	L_monocytogenes	target	Listeria monocytogenes	PNUSAL001228	Contig	18	349495	2893357	38.0	99.16	0.36	species_match	99.47	USA	Blood, NOS	2014-12
+GCF_002222715.1	L_monocytogenes	target	Listeria monocytogenes	WAPHL_LIS_A00034	Contig	29	349495	2898229	38.0	99.16	0.36	species_match	99.47	USA	environmental swab	2010-03-09
+GCF_002444915.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN049243	Contig	25	357258	2985849	38.0	99.17	0.35	species_match	99.46	Italy	blood	2013
+GCF_002445665.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN046090	Scaffold	126	566763	3049672	38.0	99.14	3.12	species_match	98.9	Italy	salami paste production	2010
+GCF_002523205.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN046085	Scaffold	29	422848	3009909	38.0	99.14	0.46	species_match	98.93	Italy	salami paste production	2010
+GCF_002523265.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN045781	Contig	53	423768	3066918	38.0	99.0	0.37	species_match	98.93	Italy	bacon	2012-04
+GCF_002525335.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN044747	Contig	20	449565	2949029	38.0	98.58	0.88	species_match	98.93	Italy	minced meat	2003
+GCF_002526815.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN045935	Scaffold	27	476854	2992888	38.0	99.14	0.32	species_match	98.93	Italy	cured sausage	2012-12
+GCF_002529905.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN046038	Scaffold	29	449022	2999398	38.0	99.14	0.6	species_match	98.94	Italy	thermized milk cheese	2011-08
+GCF_002530165.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN046025	Scaffold	26	395759	3071691	38.0	99.03	0.32	species_match	98.93	Italy	raw milk	2011-03
+GCF_002915765.1	L_monocytogenes	target	Listeria monocytogenes	CDPHFDLB-FM17-00126	Contig	18	355675	2970006	38.0	99.17	0.32	species_match	99.43	USA	environmental swab	2017-10
+GCF_002915815.1	L_monocytogenes	target	Listeria monocytogenes	CDPHFDLB-FM17-00121	Contig	22	517902	3064971	38.0	99.07	0.38	species_match	99.54	USA	environmental swab	2017-10
+GCF_002916215.1	L_monocytogenes	target	Listeria monocytogenes	CDPHFDLB-F15M02769	Contig	20	528672	3039213	38.0	99.1	0.33	species_match	98.98	USA	environmental swab	2015-09
+GCF_003011555.1	L_monocytogenes	target	Listeria monocytogenes	p963-1	Contig	49	368150	3036917	38.0	99.14	0.39	species_match	98.93	Canada	Slaughterhouse-environment	2011-02-26
+GCF_003011655.1	L_monocytogenes	target	Listeria monocytogenes	p971-1	Contig	19	452163	3141361	38.0	99.06	0.68	species_match	99.47	Canada	Slaughterhouse-environment	2011-03-19
+GCF_003054735.1	L_monocytogenes	target	Listeria monocytogenes	DFPST0073	Contig	28	544816	3025790	38.0	98.86	0.69	species_match	99.41	USA	milk	missing
+GCF_003587105.1	L_monocytogenes	target	Listeria monocytogenes	N12-0588	Contig	16	609818	2875350	38.0	99.1	0.32	species_match	99.95	Switzerland	blood	2012-04-03
+GCF_003587515.1	L_monocytogenes	target	Listeria monocytogenes	N16-0254	Contig	43	465449	3165966	38.0	99.11	0.47	species_match	98.61	Switzerland	food	2016-02-05
+GCF_003588145.1	L_monocytogenes	target	Listeria monocytogenes	N13-0281	Contig	13	571358	2936748	38.0	99.1	0.39	species_match	98.94	Switzerland	blood	2013-02-19
+GCF_003588385.1	L_monocytogenes	target	Listeria monocytogenes	N12-1639	Contig	17	450045	2890846	38.0	99.1	0.44	species_match	98.91	Switzerland	meat	2012-08-28
+GCF_003589085.1	L_monocytogenes	target	Listeria monocytogenes	N11-2554	Contig	13	571338	2931434	38.0	99.01	0.39	species_match	98.94	Switzerland	meat	2011-11-22
+GCF_003589265.1	L_monocytogenes	target	Listeria monocytogenes	N11-2039	Contig	18	439912	3042416	38.0	99.14	0.32	species_match	98.93	Switzerland	missing	2011-07-17
+GCF_003589425.1	L_monocytogenes	target	Listeria monocytogenes	N11-1837	Contig	14	638907	2967404	38.0	99.04	0.51	species_match	98.93	Switzerland	blood	2011-07-13
+GCF_003589445.1	L_monocytogenes	target	Listeria monocytogenes	N11-1698	Contig	20	435053	3035575	38.0	99.04	0.32	species_match	98.93	Switzerland	meat	2011-08-18
+GCF_003606585.1	L_monocytogenes	target	Listeria monocytogenes	PNUSAL000363	Contig	22	478776	2925962	38.0	99.17	0.32	species_match	99.44	USA	stool	2013-10
+GCF_003606915.1	L_monocytogenes	target	Listeria monocytogenes	PNUSAL000115	Contig	18	590846	2886116	38.0	99.1	0.32	species_match	98.95	USA	CSF	2013-07
+GCF_003607305.1	L_monocytogenes	target	Listeria monocytogenes	PNUSAL000246	Contig	19	478227	2926155	38.0	99.09	0.32	species_match	99.47	USA	placenta	2013-09
+GCF_003607375.1	L_monocytogenes	target	Listeria monocytogenes	PNUSAL000089	Contig	20	478671	2875044	38.0	99.17	0.32	species_match	99.47	USA	missing	2013-05
+GCF_003608135.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN028801	Contig	20	553212	3116058	38.0	99.1	0.47	species_match	98.94	USA	soft ripened cheese	2013-02-25
+GCF_003608215.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN028783	Contig	33	480186	3047353	38.0	99.14	0.35	species_match	98.93	USA	mushroom	2013-01-16
+GCF_003608975.1	L_monocytogenes	target	Listeria monocytogenes	NRRL B-33009	Contig	12	1457296	2873466	38.0	98.84	0.32	species_match	99.99	missing	mint	missing
+GCF_003609155.1	L_monocytogenes	target	Listeria monocytogenes	CFSAN022991	Contig	21	475657	3031293	38.0	99.1	0.33	species_match	98.98	USA	skinless hot dog	2014
+GCF_003703535.1	L_monocytogenes	target	Listeria monocytogenes	N13-0836	Contig	23	482471	3060375	38.0	99.15	0.41	species_match	98.58	Switzerland	meat	2013-05-30
+GCF_008269665.1	L_monocytogenes	target	Listeria monocytogenes	FSL L7-0680	Contig	13	477070	2937104	38.0	97.97	0.32	species_match	98.61	USA	soil	2018-07-20
+GCF_008269965.1	L_monocytogenes	target	Listeria monocytogenes	FSL L7-0666	Contig	12	1432886	2833670	38.0	98.2	0.41	species_match	98.63	USA	soil	2018-07-20
+GCF_008270775.1	L_monocytogenes	target	Listeria monocytogenes	FSL L7-0403	Contig	10	1447653	2869974	38.0	97.97	0.46	species_match	98.55	USA	soil	2018-06-24
+GCF_008270915.1	L_monocytogenes	target	Listeria monocytogenes	FSL L7-0408	Contig	12	514454	2844873	38.0	97.97	0.41	species_match	98.58	USA	soil	2018-06-24
+GCF_008754325.1	L_monocytogenes	target	Listeria monocytogenes	ICDC_LM1220	Contig	44	478578	3121460	38.0	98.61	0.6	species_match	99.43	China	environment	2015
+GCF_008807255.1	L_monocytogenes	target	Listeria monocytogenes	20	Chromosome	29	207064	3000197	38.0	99.1	0.39	species_match	99.46	Poland	dumplings with meat	missing
+GCF_008807435.1	L_monocytogenes	target	Listeria monocytogenes	13	Chromosome	28	253448	3006852	38.0	98.72	0.32	species_match	99.55	Poland	minestrone mix	missing
+GCF_009664755.1	L_monocytogenes	target	Listeria monocytogenes	AUSMDU00000235	Complete Genome	2	3005026	3007802	38.0	98.98	0.35	species_match	98.71	Australia	missing	2009
+GCF_009788195.1	L_monocytogenes	target	Listeria monocytogenes	ICDC-LM1866	Scaffold	13	518423	3020306	38.0	99.09	0.32	species_match	99.52	China	feces	2016-03-01
+GCF_013402195.1	L_monocytogenes	target	Listeria monocytogenes	N20-742	Contig	17	509831	2879667	38.0	98.84	0.33	species_match	99.51	Switzerland	missing	2020
+GCF_013402455.1	L_monocytogenes	target	Listeria monocytogenes	N20-0137	Contig	20	509831	2879973	38.0	98.84	0.33	species_match	99.51	Switzerland	missing	2020
+GCF_014526555.1	L_monocytogenes	target	Listeria monocytogenes	2014L-6130	Contig	7	1465141	2833139	38.0	97.97	0.32	species_match	98.62	missing	missing	missing
+GCF_014527245.1	L_monocytogenes	target	Listeria monocytogenes	2013L-5275	Contig	13	515309	2878057	38.0	98.89	0.33	species_match	99.5	missing	missing	missing
+GCF_014983645.1	L_monocytogenes	target	Listeria monocytogenes	clinical isolate of L. monocytogenes	Complete Genome	2	2992699	2996964	38.0	98.89	0.39	species_match	99.44	Germany	human listeriosis	2018
+GCF_015352765.1	L_monocytogenes	target	Listeria monocytogenes	LM14_82	Contig	15	518729	2997351	38.0	98.51	0.32	species_match	99.57	China	food	2014-08-01
+GCF_016126225.1	L_monocytogenes	target	Listeria monocytogenes	SLCC0538	Contig	24	513002	2891044	38.0	98.98	0.32	species_match	98.83	Canada	clincial	1957
+GCF_016612525.1	L_monocytogenes	target	Listeria monocytogenes	MF8044	Contig	14	573527	2956686	38.0	99.17	0.35	species_match	99.48	Norway	missing	2012
+GCF_017115685.1	L_monocytogenes	target	Listeria monocytogenes	Marseille-Q0719	Scaffold	14	1567948	3104117	38.0	98.58	0.47	species_match	98.58	Senegal	breast milk	2019-10-15
+GCF_017115705.1	L_monocytogenes	target	Listeria monocytogenes	Marseille-P9669	Contig	15	533147	3102825	38.0	98.58	0.47	species_match	98.58	Mali	breast milk	2019-10-15
+GCF_017308855.1	L_monocytogenes	target	Listeria monocytogenes	LM19056	Contig	16	503768	3039864	38.0	99.17	0.38	species_match	99.54	China	Plant	2019-07-03
+GCF_017314775.1	L_monocytogenes	target	Listeria monocytogenes	Lm_2285	Contig	47	524821	3001532	38.0	99.22	0.41	species_match	98.61	missing	pork salami	2018-05-02
+GCF_017315045.1	L_monocytogenes	target	Listeria monocytogenes	Lm_1791	Scaffold	38	479972	3014729	38.0	99.14	0.42	species_match	98.93	missing	food processing environment	2016-02-17
+GCF_018336735.1	L_monocytogenes	target	Listeria monocytogenes	MB5	Complete Genome	1	2959878	2959878	38.0	99.05	0.32	species_match	99.99	Norway	environmental	2015
+GCF_018735785.1	L_monocytogenes	target	Listeria monocytogenes	LM20	Complete Genome	1	2915057	2915057	38.0	99.22	0.32	species_match	99.5	South Korea	tissue	2016-06-08
+GCF_019265865.1	L_monocytogenes	target	Listeria monocytogenes	LM2064	Contig	16	582267	3080861	38.0	99.14	0.32	species_match	98.93	China	Environment	2020-10-21
+GCF_019740555.1	L_monocytogenes	target	Listeria monocytogenes	UNITE_641/7I	Scaffold	40	419514	2946193	38.0	98.54	0.35	species_match	98.91	missing	Cold smoked salmon brine injected	2003-01-01
+GCF_019740895.1	L_monocytogenes	target	Listeria monocytogenes	UNITE_58	Scaffold	38	398983	3035436	38.0	99.08	0.32	species_match	99.56	missing	Cold smoked salmon brine injected	2003-01-01
+GCF_020179175.1	L_monocytogenes	target	Listeria monocytogenes	S14_L003	Contig	28	540984	3016516	38.0	99.11	0.69	species_match	98.61	Russia	fish, semi-finished product	2016-09
+GCF_020179335.1	L_monocytogenes	target	Listeria monocytogenes	S19_L001	Contig	24	501662	3003036	38.0	99.19	0.4	species_match	98.69	Russia	herring	2016-03
+GCF_021197735.1	L_monocytogenes	target	Listeria monocytogenes	D75L	Contig	17	478288	2916866	38.0	99.1	0.32	species_match	98.92	Norway	teat swab	2020-01-07
+GCF_021198395.1	L_monocytogenes	target	Listeria monocytogenes	D205L	Contig	20	374701	2982159	38.0	99.1	0.32	species_match	98.97	Norway	Silage	2020-06-09
+GCF_021198585.1	L_monocytogenes	target	Listeria monocytogenes	D201L	Contig	12	1505555	2921474	38.0	99.1	0.32	species_match	98.93	Norway	Milk filter	2020-06-23
+GCF_022095975.1	L_monocytogenes	target	Listeria monocytogenes	716/5,1	Scaffold	32	584885	3052043	38.0	99.23	0.38	species_match	98.7	not applicable	not applicable	2015
+GCF_022096095.1	L_monocytogenes	target	Listeria monocytogenes	917/4	Scaffold	37	514579	3068531	38.0	99.22	0.41	species_match	98.62	not applicable	not applicable	2015
+GCF_022130885.1	L_monocytogenes	target	Listeria monocytogenes	TE_EpiCl_144	Contig	38	437349	2932124	38.0	98.7	0.37	species_match	99.98	missing	Environment	2016
+GCF_022499925.1	L_monocytogenes	target	Listeria monocytogenes	14SEL862LM	Contig	37	438819	2971814	38.0	99.15	0.32	species_match	99.54	France	food	2018
+GCF_022500055.1	L_monocytogenes	target	Listeria monocytogenes	10CEB366LM	Contig	57	422187	3085862	38.0	99.03	0.63	species_match	98.85	France	food	2018
+GCF_022507785.1	L_monocytogenes	target	Listeria monocytogenes	1959/2	Scaffold	17	599813	2953456	38.0	99.08	0.35	species_match	98.93	not applicable	not applicable	2014
+GCF_022683085.1	L_monocytogenes	target	Listeria monocytogenes	L834	Contig	34	510680	2966021	38.0	99.02	0.39	species_match	98.93	Denmark	pork	2019-09-23
+GCF_022683365.1	L_monocytogenes	target	Listeria monocytogenes	L680	Contig	26	413076	2878280	38.0	99.17	0.32	species_match	99.49	Netherlands	pork	2019-05-15
+GCF_022684535.1	L_monocytogenes	target	Listeria monocytogenes	L1661	Contig	16	568594	3034157	38.0	99.1	0.33	species_match	98.98	Australia	beef	2020-07-22
+GCF_023284525.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.312882.1.42	Contig	27	521633	2959911	38.0	99.12	0.55	species_match	99.5	missing	food producing environment surface	2021-05-13
+GCF_023284865.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.312882.1.23	Contig	31	521634	2960747	38.0	99.14	0.66	species_match	99.5	missing	food producing environment surface	2020-07-25
+GCF_023284885.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.312882.1.22	Contig	30	521634	2960233	38.0	99.14	0.57	species_match	99.5	missing	food producing environment surface	2020-07-25
+GCF_023285065.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.312882.1.14	Contig	24	521634	2998733	38.0	99.14	0.55	species_match	99.45	missing	food producing environment surface	2020-07-25
+GCF_023285545.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.305806.1.15	Scaffold	17	521745	2896188	38.0	99.14	0.36	species_match	99.5	missing	food producing environment surface	2020-07-16
+GCF_023285745.1	L_monocytogenes	target	Listeria monocytogenes	2021.TE.300924.1.5	Contig	40	521633	2898110	38.0	99.14	0.36	species_match	99.5	missing	food producing environment surface	2020-07-16
+GCF_023838965.1	L_monocytogenes	target	Listeria monocytogenes	ICDC_LM1540	Contig	14	599825	2966401	38.0	99.17	0.32	species_match	99.43	China	fish viscera	2015
+GCF_023839245.1	L_monocytogenes	target	Listeria monocytogenes	ICDC_LM1525	Contig	17	599825	2966490	38.0	99.17	0.32	species_match	99.43	China	aquarium water	2015
+GCF_024703095.1	L_monocytogenes	target	Listeria monocytogenes	20153	Scaffold	16	621462	2984202	38.0	99.09	0.32	species_match	99.54	Greece	Greek mizithra cheese	2016-11
+GCF_029872415.2	L_monocytogenes	target	Listeria monocytogenes	GIMC2071:Lmc9864	Complete Genome	1	2948202	2948202	38.0	99.14	0.44	species_match	98.91	Russia	beef cheek	2021-02-24
+GCF_030069855.1	L_monocytogenes	target	Listeria monocytogenes	CrieF605	Scaffold	17	542827	2991334	38.0	99.04	0.41	species_match	98.61	Russia	food	2020-07-20
+GCF_030210245.1	L_monocytogenes	target	Listeria monocytogenes	LMQ19	Scaffold	19	476881	2960140	38.0	99.14	0.46	species_match	98.93	South Korea	slaughterhouse carcass	2017-05-22
+GCF_030210595.1	L_monocytogenes	target	Listeria monocytogenes	LMQ29	Scaffold	15	476566	2931578	38.0	98.98	0.32	species_match	98.79	South Korea	pig slaughterhouse hall floor	2020-07-21
+GCF_030210755.1	L_monocytogenes	target	Listeria monocytogenes	LMQ35	Scaffold	19	476387	2963909	38.0	99.14	0.46	species_match	98.93	South Korea	pig slaughterhouse drain	2021-07-14
+GCF_030480725.1	L_monocytogenes	target	Listeria monocytogenes	LM22	Contig	7	1517108	2860336	38.0	97.82	0.3	species_match	99.51	China	cerebrospinal fluid	2018-11
+GCF_030480895.1	L_monocytogenes	target	Listeria monocytogenes	LM37	Contig	10	543127	2975526	38.0	98.95	0.75	species_match	98.68	China	blood	2022-09
+GCF_031843125.1	L_monocytogenes	target	Listeria monocytogenes	UTK S2-0021	Contig	14	582487	2843622	38.0	99.1	0.32	species_match	98.93	USA	soil	2022-09
+GCF_034653835.1	L_monocytogenes	target	Listeria monocytogenes	AL10	Contig	37	481106	3109674	38.0	99.22	0.41	species_match	98.58	Lebanon	cheese	2017-04-17
+GCF_036236355.1	L_monocytogenes	target	Listeria monocytogenes	NewTec_Lm-1704	Scaffold	33	439606	2993599	38.0	98.84	0.41	species_match	98.61	Spain	pork processing facility drain	2019-01-22
+GCF_036492575.1	L_monocytogenes	target	Listeria monocytogenes	T4_E_2E6-Lm4	Contig	18	541705	2997567	38.0	99.22	0.41	species_match	98.62	United Kingdom	Food factory - non-food contact	2022-04-21
+GCF_036813695.1	L_monocytogenes	target	Listeria monocytogenes	8	Contig	29	480933	2958451	38.0	99.1	0.32	species_match	99.95	China	cerebrospinal fluid, blood	2015
+GCF_036814555.1	L_monocytogenes	target	Listeria monocytogenes	45	Contig	103	531951	3062083	38.0	99.14	0.63	species_match	98.93	China	chicken	2020-02-12
+GCF_036814905.1	L_monocytogenes	target	Listeria monocytogenes	2	Contig	25	579375	2969429	38.0	99.14	0.32	species_match	98.93	China	liangpi chinese salad	2019
+GCF_038377325.1	L_monocytogenes	target	Listeria monocytogenes	18LM001	Contig	14	355552	2965065	38.0	99.17	0.32	species_match	99.42	China	not collected	2018
+GCF_038380965.1	L_monocytogenes	target	Listeria monocytogenes	22LM001	Contig	18	476807	2961517	38.0	99.17	0.32	species_match	99.37	China	not collected	2022
+GCF_040906205.1	L_monocytogenes	target	Listeria monocytogenes	PS02306	Contig	22	547285	2892302	38.0	99.17	0.32	species_match	99.5	USA	Food processing	2022-02-13
+GCF_040906305.1	L_monocytogenes	target	Listeria monocytogenes	PS02012	Contig	21	1487022	2890713	38.0	98.5	0.89	species_match	98.96	USA	Food processing	2021-12-08
+GCF_040906585.1	L_monocytogenes	target	Listeria monocytogenes	PS01234	Contig	21	1458882	2854617	38.0	98.45	0.32	species_match	98.95	USA	Food processing	2021-01-26
+GCF_041199895.1	L_monocytogenes	target	Listeria monocytogenes	AM3	Contig	128	621806	3108676	38.0	99.06	0.41	species_match	99.43	South Africa	beef meat	2021-10-21
+GCF_041417855.1	L_monocytogenes	target	Listeria monocytogenes	1_13	Contig	22	439581	3009166	38.0	99.14	0.32	species_match	98.93	China	food	2024-05-31
+GCF_041417955.1	L_monocytogenes	target	Listeria monocytogenes	1_6	Contig	15	478276	2917081	38.0	99.17	0.32	species_match	99.53	China	food	2024-05-31
+GCF_041753735.1	L_monocytogenes	target	Listeria monocytogenes	N24-0306	Complete Genome	2	3041829	3098712	38.0	99.16	0.56	species_match	99.32	Switzerland	food	2024-02-16
+GCF_041756895.1	L_monocytogenes	target	Listeria monocytogenes	N22-0795	Complete Genome	1	2917118	2917118	38.0	99.17	0.32	species_match	99.49	Switzerland	blood	2022-04-29
+GCF_042136305.1	L_monocytogenes	target	Listeria monocytogenes	GIMC2185:LmcZhH_4	Contig	23	347290	2919267	38.0	98.58	0.32	species_match	98.93	Russia	blood	2024-06-26
+GCF_044441485.1	L_monocytogenes	target	Listeria monocytogenes	MF8432	Contig	16	439003	2955131	38.0	99.13	0.32	species_match	98.93	Norway	food processing environment	2023
+GCF_047944705.1	L_monocytogenes	target	Listeria monocytogenes	N23-3164	Contig	11	1458073	2872565	38.0	99.02	0.32	species_match	99.99	Switzerland	food	2024
+GCF_048156405.1	L_monocytogenes	target	Listeria monocytogenes	S2020050	Scaffold	17	542617	2977088	38.0	98.95	0.41	species_match	98.6	China	food	2020
+GCF_048319905.1	L_monocytogenes	target	Listeria monocytogenes	LM21	Complete Genome	1	2969240	2969240	38.0	98.52	0.52	species_match	98.94	South Korea		2016-06-16
+GCF_048630515.1	L_monocytogenes	target	Listeria monocytogenes	757923	Complete Genome	2	2962432	3024631	38.0	99.26	0.41	species_match	98.62	United Kingdom	food	2019-06-01
+GCF_051060745.1	L_monocytogenes	target	Listeria monocytogenes	GIMC2058:LmcH67-4	Contig	17	476888	2875548	38.0	99.17	0.32	species_match	99.51	Russia	throat swab	2020-11-12
+GCF_052779925.1	L_monocytogenes	target	Listeria monocytogenes	Lm_406	Complete Genome	1	2945406	2945406	38.0	99.17	0.32	species_match	99.49	Germany	Wastewater treatment plant	2023-08-21
+GCF_052809925.1	L_monocytogenes	target	Listeria monocytogenes	Lm_151	Complete Genome	1	2950327	2950327	38.0	99.17	0.32	species_match	99.47	Germany	Wastewater treatment plant	2023-02-27
+GCF_052810485.1	L_monocytogenes	target	Listeria monocytogenes	Lm_142	Complete Genome	1	3002764	3002764	38.0	98.82	0.32	species_match	98.95	Germany	Wastewater treatment plant	2023-02-20
+GCF_052811925.1	L_monocytogenes	target	Listeria monocytogenes	Lm_090	Complete Genome	1	2950327	2950327	38.0	99.17	0.32	species_match	99.47	Germany	Wastewater treatment plant	2023-01-23
+GCF_052814775.1	L_monocytogenes	target	Listeria monocytogenes	18-00258	Complete Genome	1	3028444	3028444	38.0	99.14	0.32	species_match	98.94	Germany	blood	2018
+GCF_052818725.1	L_monocytogenes	target	Listeria monocytogenes	21-05647	Complete Genome	1	2919500	2919500	38.0	99.1	0.39	species_match	98.95	Germany	cerebrospinal fluid	2021
+GCF_053413955.1	L_monocytogenes	target	Listeria monocytogenes	AM041	Contig	25	528698	3012763	38.0	99.14	0.32	species_match	98.93	missing	missing	missing
+GCF_054870645.1	L_monocytogenes	target	Listeria monocytogenes	22	Contig	17	1454287	2887242	38.0	98.58	0.44	species_match	98.91	Russia	raw cream	2023-02-01
+GCF_054870705.1	L_monocytogenes	target	Listeria monocytogenes	154809	Contig	26	359003	2973781	38.0	99.05	0.4	species_match	98.65	Russia	frozen cod fillet	2023-08
+GCF_054877445.1	L_monocytogenes	target	Listeria monocytogenes	191717	Contig	25	542493	3038320	38.0	98.83	0.41	species_match	98.58	Russia	boneless poultry meat	2022-12
+GCF_055775725.1	L_monocytogenes	target	Listeria monocytogenes	BfR L1558	Contig	19	400269	2914387	38.0	99.17	0.32	species_match	99.48	Germany	Fish product	not collected
+GCF_056241085.1	L_monocytogenes	target	Listeria monocytogenes	Lm_333	Complete Genome	1	2945489	2945489	38.0	99.17	0.32	species_match	99.49	Germany	Wastewater treatment plant	2023-07-10
+GCF_056683355.1	L_monocytogenes	target	Listeria monocytogenes	L4	Contig	13	542551	3037145	38.0	98.95	0.71	species_match	98.61	Philippines		2024-11-22
+GCF_057553555.1	L_monocytogenes	target	Listeria monocytogenes	K12	Contig	24	444056	2916717	38.0	99.17	0.32	species_match	99.48	Japan	salmon roe_31	2023
+GCF_058147325.1	L_monocytogenes	target	Listeria monocytogenes	Lis-ZJAFU-0007	Contig	28	541668	2976833	38.0	98.95	0.41	species_match	98.6	China	raw meat	2024-04-05
+GCF_058150415.1	L_monocytogenes	target	Listeria monocytogenes	20L817	Complete Genome	3	3009332	3113683	38.0	99.18	0.63	species_match	98.94	China	pre-made raw pork meat	2020
+GCF_058536565.1	L_monocytogenes	target	Listeria monocytogenes		Contig	13	564001	2959583	38.0	99.16	0.35	species_match	99.47	Norway	urban or natural environment	2023
+GCF_060300695.1	L_monocytogenes	target	Listeria monocytogenes	475 wild type	Contig	28	539523	2919614	38.0	99.17	0.32	species_match	99.44	Germany	patient	2018
+GCF_060300895.1	L_monocytogenes	target	Listeria monocytogenes	442 wild type	Contig	27	475225	2913293	38.0	99.17	0.32	species_match	99.49	Germany	Sausage (Mettwurst) finely minced	2019-11
+GCF_062023797.1	L_monocytogenes	target	Listeria monocytogenes	LM8	Contig	20	496285	2980602	38.0	98.85	0.48	species_match	98.79	China	human body fluid	2025-10-17
+GCF_900034785.1	L_monocytogenes	target	Listeria monocytogenes	2842STDY5753879	Scaffold	10	479024	2871639	38.0	98.45	0.32	species_match	98.91	Netherlands	blood	2006/2012
+GCF_900074875.1	L_monocytogenes	target	Listeria monocytogenes		Contig	39	375890	2992748	38.0	99.17	0.35	species_match	99.44	India	blood	2013
+GCF_965139075.1	L_monocytogenes	target	Listeria monocytogenes	CIP58.56	Scaffold	15	517668	2876823	38.0	99.17	0.32	species_match	99.51	not provided		not provided
+GCF_986271185.1	L_monocytogenes	target	Listeria monocytogenes		Complete Genome	1	2979902	2979902	38.0	98.62	0.32	species_match	99.44	not applicable		not applicable
+GCF_000195795.1	L_innocua	near_neighbour	Listeria innocua Clip11262	Clip11262	Complete Genome	2	3011208	3093113	37.5	99.35	0.09	species_match	99.41			
+GCF_000960585.1	L_innocua	near_neighbour	Listeria innocua	9KSM	Scaffold	21	481439	2911156	37.5	99.21	0.12	species_match	98.81	Austria	food processing environment	2012
+GCF_004636665.1	L_innocua	near_neighbour	Listeria innocua	F6217	Complete Genome	1	2855969	2855969	37.5	99.4	0.13	species_match	98.64	USA	missing	missing
+GCF_009807635.1	L_innocua	near_neighbour	Listeria innocua	LIN182	Contig	23	478551	2954459	37.5	99.35	0.06	species_match	98.92	missing	Chicken, thigh	2016-09
+GCF_014222995.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-1670	Contig	22	475881	2842490	37.5	99.31	0.2	species_match	96.42	USA	soil	2018-11-04
+GCF_014223065.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-1663	Contig	125	549990	2998422	37.0	99.04	0.13	species_match	96.63	USA	soil	2018-11-04
+GCF_014223075.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-1661	Contig	11	1531543	2890585	37.0	99.04	0.16	species_match	96.45	USA	soil	2018-11-04
+GCF_014223405.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-1624	Contig	19	487159	2861166	37.5	99.2	0.5	species_match	98.35	USA	soil	2018-10-21
+GCF_014226785.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-0795	Contig	33	518966	3000907	37.0	99.32	0.62	species_match	98.36	USA	soil	2018-08-04
+GCF_014228215.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-0317	Contig	15	475666	2882025	37.5	99.35	0.17	species_match	98.37	USA	soil	2018-06-02
+GCF_014228325.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-0304	Contig	28	524942	3077314	37.0	99.35	0.77	species_match	98.34	USA	soil	2018-06-03
+GCF_014228355.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-0291	Contig	10	1501383	2857661	37.5	99.35	0.11	species_match	98.36	USA	soil	2018-05-28
+GCF_014228445.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-0280	Contig	15	528850	2796832	37.5	99.35	0.07	species_match	98.4	USA	soil	2018-05-28
+GCF_014527355.1	L_innocua	near_neighbour	Listeria innocua	G2383	Contig	12	545703	2910464	37.5	99.35	0.07	species_match	98.34	missing	missing	missing
+GCF_015275445.1	L_innocua	near_neighbour	Listeria innocua	FSL W9-1189	Contig	12	553288	2835688	37.5	99.33	0.09	species_match	98.84	USA	water	2018
+GCF_015277145.1	L_innocua	near_neighbour	Listeria innocua	FSL W9-0283	Contig	13	1411247	2789286	37.5	99.33	0.06	species_match	98.85	USA	water	2017
+GCF_015277345.1	L_innocua	near_neighbour	Listeria innocua	FSL W9-0238	Contig	8	1478364	2853001	37.5	99.2	0.28	species_match	98.34	USA	water	2017
+GCF_016882005.1	L_innocua	near_neighbour	Listeria innocua	Lin13-009	Contig	20	1444484	2878607	37.5	99.31	0.07	species_match	98.33	Australia	Dairy farm	2013
+GCF_016882025.1	L_innocua	near_neighbour	Listeria innocua	Lin13-011	Contig	10	539766	2894891	37.5	99.27	0.44	species_match	99.42	Australia	Dairy farm	2013
+GCF_016882045.1	L_innocua	near_neighbour	Listeria innocua	Lin13-010	Contig	10	581457	2932174	37.0	99.35	0.07	species_match	96.42	Australia	Dairy farm	2013
+GCF_016882145.1	L_innocua	near_neighbour	Listeria innocua	Lin13-004	Contig	11	564275	2819315	37.5	98.68	0.17	species_match	98.87	Australia	Dairy farm	2013
+GCF_018440765.1	L_innocua	near_neighbour	Listeria innocua	UCDL146	Contig	38	469928	3026780	37.5	99.34	0.44	species_match	98.81	United Kingdom	meat environment	2012
+GCF_024721545.1	L_innocua	near_neighbour	Listeria innocua	2012L-5520	Complete Genome	1	2826835	2826835	37.5	99.4	0.12	species_match	98.83	missing	missing	missing
+GCF_024800705.1	L_innocua	near_neighbour	Listeria innocua	F6215	Complete Genome	2	2889324	2943855	37.5	99.35	0.07	species_match	98.36	USA	meat	missing
+GCF_026616355.1	L_innocua	near_neighbour	Listeria innocua	L57	Contig	24	535809	2885075	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Mince	2017-10-25
+GCF_026616375.1	L_innocua	near_neighbour	Listeria innocua	L59	Contig	21	519289	2884496	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Patties	2017-10-25
+GCF_026616445.1	L_innocua	near_neighbour	Listeria innocua	L61	Contig	25	536589	2885626	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Biltong	2017-10-25
+GCF_026616515.1	L_innocua	near_neighbour	Listeria innocua	L85	Contig	41	495937	2971356	37.5	99.04	0.21	species_match	98.91	South Africa	Beef Minced meat	2017-10-25
+GCF_026616525.1	L_innocua	near_neighbour	Listeria innocua	L80	Contig	22	559278	2884910	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Biltong	2017-10-25
+GCF_026616535.1	L_innocua	near_neighbour	Listeria innocua	L145	Contig	24	539048	2904505	37.5	99.35	0.23	species_match	99.41	South Africa	Beef Minced meat	2017-10-25
+GCF_026616715.1	L_innocua	near_neighbour	Listeria innocua	L755	Contig	94	71390	2885942	37.5	98.63	0.72	species_match	99.41	South Africa	Beef mince	2017-10-10
+GCF_026616745.1	L_innocua	near_neighbour	Listeria innocua	L1221	Contig	60	209637	3037956	37.5	99.35	0.44	species_match	98.69	South Africa	Chicken leg Quarter	2017-11-05
+GCF_026616845.1	L_innocua	near_neighbour	Listeria innocua	L18	Contig	40	519375	2890340	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Wors	2017-10-25
+GCF_027853395.1	L_innocua	near_neighbour	Listeria innocua	LS50	Scaffold	37	1468580	2828895	37.5	99.31	0.13	species_match	98.93	USA	raw milk: raw sheep's milk	2014
+GCF_029870605.1	L_innocua	near_neighbour	Listeria innocua	MF8051	Contig	10	591031	2912437	37.5	99.35	0.1	species_match	98.9	Norway	food processing environment	2002
+GCF_029870645.1	L_innocua	near_neighbour	Listeria innocua	MF4608	Contig	15	445967	2845433	37.5	99.25	0.23	species_match	98.91	Norway	food processing environment	2012
+GCF_029872445.1	L_innocua	near_neighbour	Listeria innocua	MF4386	Contig	8	1427160	2822083	37.5	99.04	0.07	species_match	98.92	Norway	food processing environment	2012
+GCF_029872485.1	L_innocua	near_neighbour	Listeria innocua	MF4031	Contig	9	1427023	2782850	37.5	99.04	0.07	species_match	98.92	Norway	food processing environment	2011
+GCF_030348085.1	L_innocua	near_neighbour	Listeria innocua	LI-34	Contig	16	544816	2962763	37.5	99.35	0.06	species_match	98.32	Egypt	Milk and Dairy products	2017
+GCF_034653195.1	L_innocua	near_neighbour	Listeria innocua	AL22	Contig	14	694731	2820943	37.5	99.35	0.06	species_match	99.43	Lebanon	cheese	2019-05-09
+GCF_040235195.1	L_innocua	near_neighbour	Listeria innocua	4-99	Complete Genome	1	2910585	2910585	37.5	99.28	0.38	species_match	99.43	China	slaughterhouses	2020
+GCF_042660525.1	L_innocua	near_neighbour	Listeria innocua	CCUG 15531	Scaffold	18	470407	2855628	37.5	99.15	0.36	species_match	99.99	missing	missing	2021
+GCF_045866355.1	L_innocua	near_neighbour	Listeria innocua	20V-2-1	Contig	86	54984	2987150	37.5	97.87	0.48	species_match	98.35	Japan	frozen corn	2020-12
+GCF_054881795.1	L_innocua	near_neighbour	Listeria innocua	NP5	Contig	13	590640	2946586	37.5	99.33	1.03	species_match	98.88	India	Coriandrum sativum	2023-01-02
+GCF_060211445.1	L_innocua	near_neighbour	Listeria innocua	CICC 10416	Scaffold	15	393700	2962602	37.5	98.84	1.58	species_match	99.99	China	culture collection	2010
+GCF_060253595.1	L_innocua	near_neighbour	Listeria innocua	HPB_7457	Contig	71	76144	2939412	37.5	99.35	0.06	species_match	98.91	not provided	Environmental: Food processing plant	not provided
+GCF_060254135.1	L_innocua	near_neighbour	Listeria innocua	HPB_538	Contig	29	226352	2821549	37.5	99.04	0.11	species_match	98.85	not provided	Food: Zucchini	not provided
+GCF_060256075.1	L_innocua	near_neighbour	Listeria innocua	HPB_118	Contig	16	498911	2857823	37.5	98.59	0.21	species_match	99.43	not provided	Food: Capicola	not provided
+GCF_062080491.1	L_innocua	near_neighbour	Listeria innocua	HPB_9131	Contig	154	46998	2857880	37.5	98.59	0.13	species_match	98.92	not provided	Food: Mashed potatoes	not provided
+GCF_965118325.1	L_innocua	near_neighbour	Listeria innocua	EU2172 A	Contig	14	1454727	2877781	37.5	99.35	0.06	species_match	98.91	France	bacterial strain isolated from salmon	1998-01-01
+GCF_014227485.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0515	Contig	12	463037	2693464	39.0	97.92	0.36	species_match	98.57	USA	soil	2018-07-01
+GCF_014228015.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0368	Contig	9	531285	2780794	38.5	97.92	0.07	species_match	98.57	USA	soil	2018-06-07
+GCF_014228095.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0350	Contig	10	1410059	2733216	39.0	97.88	0.06	species_match	98.37	USA	soil	2018-06-05
+GCF_014228185.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0329	Contig	9	518466	2721609	39.0	97.83	0.36	species_match	98.34	USA	soil	2018-06-05
+GCF_014228195.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0331	Contig	11	1375048	2708141	38.5	97.92	0.06	species_match	98.38	USA	soil	2018-06-05
+GCF_015274875.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-1346	Contig	16	509334	2814287	38.5	97.92	0.41	species_match	98.56	USA	water	2018
+GCF_015275295.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-1217	Contig	7	525576	2736772	38.5	97.92	0.07	species_match	98.52	USA	water	2018
+GCF_015275885.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0752	Contig	10	531440	2741215	38.5	97.88	0.1	species_match	98.53	USA	water	2017
+GCF_015275895.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0663	Contig	8	524314	2726587	38.5	97.22	0.07	species_match	98.57	USA	water	2017
+GCF_015275985.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0646	Contig	9	507229	2726433	38.5	97.92	0.07	species_match	98.57	USA	water	2017
+GCF_015276265.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0603	Contig	12	529476	2905268	38.5	97.9	0.36	species_match	98.58	USA	water	2017
+GCF_015276435.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0586	Contig	20	523580	2749854	38.5	97.92	0.07	species_match	98.62	USA	water	2017
+GCF_015276655.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0526	Contig	9	522025	2738471	38.5	97.92	0.15	species_match	98.56	USA	water	2017
+GCF_015277225.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0242	Contig	10	523390	2730046	38.5	97.88	0.1	species_match	98.5	USA	water	2017
+GCF_017363645.1	L_marthii	near_neighbour	Listeria marthii	2012L-5524	Contig	8	1392031	2737526	38.5	97.92	0.07	species_match	98.58	USA	environmental	missing
+GCF_014224285.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cossartiae	FSL L7-1425	Contig	12	495198	2778324	39.0	97.01	0.36	subspecies_match	98.4	USA	soil	2018-10-13
+GCF_014228605.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cossartiae	FSL L7-0253	Contig	12	522584	2800390	39.0	97.92	0.1	subspecies_match	97.54	USA	soil	2018-05-27
+GCF_021029975.1	L_cossartiae	near_neighbour	Listeria cossartiae	UTK_C1-0005-E1	Contig	15	399572	2861014	38.5	97.92	0.09	derived_species_match	96.44	USA	soil	2021-06-16
+GCF_021029985.1	L_cossartiae	near_neighbour	Listeria cossartiae	UTK_C1-0002-E1	Contig	15	399572	2862101	38.5	97.92	0.09	derived_species_match	96.44	USA	soil	2021-06-16
+GCF_031842595.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0072	Contig	9	1403093	2745156	38.5	97.78	0.11	subspecies_match	96.62	USA	soil	2022-09
+GCF_031842645.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0065	Contig	8	1390909	2733931	38.5	97.76	0.36	subspecies_match	96.73	USA	soil	2022-09
+GCF_031842755.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0061	Contig	10	524833	2728973	38.5	97.92	0.36	subspecies_match	96.44	USA	soil	2022-09
+GCF_031842865.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0038	Contig	8	1379489	2732291	38.5	97.83	0.4	subspecies_match	96.59	USA	soil	2022-09
+GCF_031842905.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0030	Contig	9	1390909	2733816	38.5	97.76	0.36	subspecies_match	96.73	USA	soil	2022-09
+GCF_031843065.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0025	Contig	10	524833	2728670	38.5	97.92	0.36	subspecies_match	96.44	USA	soil	2022-09
+GCF_031843105.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0020	Contig	10	1456157	2859285	38.5	97.78	0.21	subspecies_match	96.62	USA	soil	2022-09
+GCF_031843305.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0006	Contig	11	523156	2729613	39.0	97.92	0.36	subspecies_match	96.44	USA	soil	2022-09
+GCF_031843325.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0004	Contig	11	523527	2728357	38.5	97.92	0.36	subspecies_match	96.44	USA	soil	2022-09
+GCF_031843365.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0002	Contig	10	1455563	2860535	38.5	97.78	0.21	subspecies_match	96.62	USA	soil	2022-09
+GCF_031843415.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0018	Contig	12	1456157	2860179	38.5	97.78	0.21	subspecies_match	96.62	USA	soil	2022-09
+GCF_014222885.1	L_farberi	near_neighbour	Listeria farberi	FSL L7-1699	Contig	86	526446	2991801	37.0	99.43	0.84	species_match	99.36	USA	soil	2018-11-12
+GCF_014222925.1	L_farberi	near_neighbour	Listeria farberi	FSL L7-1693	Contig	16	1512479	2863364	37.0	99.43	0.25	species_match	99.37	USA	soil	2018-11-12
+GCF_014229295.1	L_farberi	near_neighbour	Listeria farberi	FSL L7-0083	Contig	15	1483358	2935814	37.0	99.38	0.22	species_match	99.44	USA	soil	2018-04-28
+GCF_014229345.1	L_farberi	near_neighbour	Listeria farberi	FSL L7-0072	Contig	14	539249	2948585	37.0	99.43	0.31	species_match	99.42	USA	soil	2018-04-28
+GCF_014223685.1	L_immobilis	near_neighbour	Listeria immobilis	FSL L7-1554	Contig	41	144674	2923001	36.0	95.35	1.44	species_match	99.41	USA	soil	2018-10-13
+GCF_014224035.1	L_immobilis	near_neighbour	Listeria immobilis	FSL L7-1485	Contig	57	155385	2904865	36.0	95.35	1.48	species_match	99.43	USA	soil	2018-10-11
+GCF_014322845.1	L_immobilis	near_neighbour	Listeria immobilis	FSL L7-1517	Contig	33	227776	2972798	36.0	96.22	1.23	species_match	98.31	USA	soil	2018-10-10
+GCF_015274825.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-1370	Contig	12	1479036	2838630	36.0	99.73	0.21	species_match	99.1	USA	water	2018
+GCF_015275595.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-1036	Contig	21	382032	2869636	36.0	99.73	0.05	species_match	99.18	USA	water	2018
+GCF_015275695.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0994	Contig	91	178269	2860964	36.0	99.73	0.06	species_match	99.11	USA	water	2018
+GCF_015275855.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0665	Contig	26	225793	2845545	36.0	99.73	0.17	species_match	99.19	USA	water	2017
+GCF_015276085.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0626	Contig	30	254250	2880271	36.0	99.73	0.12	species_match	99.15	USA	water	2017
+GCF_015276575.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0537	Contig	12	509522	2892666	36.0	99.69	0.14	species_match	99.17	USA	water	2017
+GCF_015276675.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0522	Contig	16	511713	2809261	36.0	99.73	0.61	species_match	99.21	USA	water	2017
+GCF_015277455.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0273	Contig	28	263761	2878367	36.0	99.73	0.12	species_match	99.16	USA	water	2017
+GCF_039668495.1	L_welshimeri	near_neighbour	Listeria welshimeri	2002997-04	Contig	227	62706	2884150	36.5	99.53	0.99	species_match	99.25	Canada	Meat processing plant	2021
+GCF_054870805.1	L_welshimeri	near_neighbour	Listeria welshimeri	109	Contig	14	614316	2784936	36.5	98.58	0.04	species_match	99.18	Russia	minced meat	2023-04-28
+GCF_054877295.1	L_welshimeri	near_neighbour	Listeria welshimeri	194973	Contig	20	248436	2807068	36.5	99.7	0.02	species_match	99.25	Russia	frozen chicken sausages	2022-12
+GCF_059693185.1	L_welshimeri	near_neighbour	Listeria welshimeri	GIMC2049:LmcC11	Chromosome	7	1839029	2799555	36.5	99.72	0.02	species_match	99.25	Russia	meat processing plant	2020
+GCF_060252375.1	L_welshimeri	near_neighbour	Listeria welshimeri	HPB_92	Contig	111	59847	2732099	36.5	99.62	0.02	species_match	99.22	not provided	Food: Meat	not provided
+GCF_061311935.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL R12-1509	Contig	23	231183	2811549	36.0	99.73	0.02	species_match	99.18	USA	feces	2018/2019
+GCF_061311995.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL R12-1508	Contig	23	231183	2811549	36.0	99.73	0.02	species_match	99.18	USA	feces	2018/2019
+GCF_006339625.1	L_seeligeri	near_neighbour	Listeria seeligeri	RR4	Chromosome	12	576760	2872774	37.5	99.62	0.32	species_match	98.13	missing	missing	2018-12-29
+GCF_014225645.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL L7-1054	Contig	53	222898	2869455	37.0	98.98	1.61	species_match	96.52	USA	soil	2018-08-22
+GCF_014225665.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL L7-1051	Contig	36	153318	2793199	37.5	99.28	0.97	species_match	96.57	USA	soil	2018-08-22
+GCF_014226655.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL L7-0835	Contig	24	225868	2821737	37.0	99.25	0.46	species_match	96.58	USA	soil	2018-08-09
+GCF_014228935.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL L7-0181	Contig	23	321332	2845264	37.5	99.28	0.72	species_match	96.61	USA	soil	2018-05-28
+GCF_015275765.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL W9-0993	Contig	19	348019	2838443	37.5	99.28	1.14	species_match	96.55	USA	water	2018
+GCF_015276375.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL W9-0592	Contig	18	348594	2838313	37.5	99.28	1.14	species_match	96.57	USA	water	2017
+GCF_015697685.1	L_seeligeri	near_neighbour	Listeria seeligeri	Sr73	Complete Genome	2	2867282	2927941	37.5	99.54	0.27	species_match	97.96	Poland	soil sample from dry pine forest	2017
+GCF_027863975.1	L_seeligeri	near_neighbour	Listeria seeligeri	LS37	Scaffold	54	271875	2840636	37.5	99.28	0.35	species_match	98.06	USA	drag swab: produce field	2014
+GCF_036492025.1	L_seeligeri	near_neighbour	Listeria seeligeri	T4_G_1E24-Lsp1	Contig	63	187033	2959638	37.0	99.68	0.29	species_match	97.95	United Kingdom	Food factory - non-food contact	2022-04-21
+GCF_036492065.1	L_seeligeri	near_neighbour	Listeria seeligeri	T4_E_1E24-Lm3	Contig	23	397366	2982303	37.5	99.61	0.25	species_match	98.14	United Kingdom	Food factory - non-food contact	2022-04-21
+GCF_036492325.1	L_seeligeri	near_neighbour	Listeria seeligeri	T0_F_2E6_Lsp1	Contig	27	355391	2927619	37.0	99.68	0.32	species_match	98.15	United Kingdom	Food factory - non-food contact	2021-11-15
+GCF_036492365.1	L_seeligeri	near_neighbour	Listeria seeligeri	T0_F_1E24_Lps1	Contig	30	397439	2970142	37.0	99.68	0.32	species_match	98.15	United Kingdom	Food factory - non-food contact	2021-11-15
+GCF_036492475.1	L_seeligeri	near_neighbour	Listeria seeligeri	T0_B_1E24_Lsp1	Contig	60	186510	2959355	37.0	99.68	0.29	species_match	97.95	United Kingdom	Food factory - non-food contact	2021-11-15
+GCF_060252795.1	L_seeligeri	near_neighbour	Listeria seeligeri	HPB_8602	Contig	30	317993	2847009	37.5	98.67	0.44	species_match	98.16	not provided	Food: Organic mint	not provided
+GCF_003236405.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv049	Scaffold	67	83020	2854102	37.0	95.74	0.2	derived_species_match	99.5	China	intestinal content	2015-07-22
+GCF_003236475.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv053	Scaffold	68	79930	2850976	37.0	96.01	0.2	derived_species_match	99.5	China	intestinal contents	2015-07-22
+GCF_003236515.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv050	Scaffold	64	83020	2850676	37.0	95.74	0.2	derived_species_match	99.5	China	intestinal content	2015-07-22
+GCF_003236545.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv052	Contig	60	87279	2863860	37.0	96.01	0.2	derived_species_match	99.5	China	intestinal content	2015-07-22
+GCF_003236675.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv055	Contig	61	83057	2863991	37.0	96.01	0.2	derived_species_match	99.5	China	intestinal content	2015-07-22
+GCF_003316755.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv047	Contig	62	87279	2863909	37.0	95.74	0.2	derived_species_match	99.5	China	intestine	2015-07-22
+GCF_014527285.1	L_ivanovii	near_neighbour	Listeria ivanovii	H3291	Contig	18	553165	2890803	37.0	99.62	0.04	derived_species_match	99.96	missing	missing	missing
+GCF_040235225.1	L_ivanovii	near_neighbour	Listeria ivanovii	1-1	Complete Genome	1	2919548	2919548	37.0	99.58	0.04	derived_species_match	99.99	China	slaughterhouses	2020
+GCF_041222735.1	L_ivanovii	near_neighbour	Listeria ivanovii	F5999	Complete Genome	1	2919548	2919548	37.0	99.62	0.04	derived_species_match	99.99	missing	missing	missing
+GCF_041222745.1	L_ivanovii	near_neighbour	Listeria ivanovii subsp. ivanovii	PNUSAL001964	Complete Genome	1	2928039	2928039	37.0	99.37	0.04	subspecies_match	99.95	USA	blood	2015
+GCF_049897965.1	L_ivanovii	near_neighbour	Listeria ivanovii	H3291	Contig	28	354993	2895920	37.0	99.62	0.04	derived_species_match	99.96	missing	missing	missing
+GCF_049976085.1	L_ivanovii	near_neighbour	Listeria ivanovii	F6000	Contig	204	54035	2931624	37.0	99.67	0.16	derived_species_match	99.98	USA	missing	missing
+GCF_049976095.1	L_ivanovii	near_neighbour	Listeria ivanovii	F4084	Contig	25	550207	2890753	37.0	99.5	0.04	derived_species_match	99.95	USA	missing	missing
+GCF_060252415.1	L_ivanovii	near_neighbour	Listeria ivanovii	HPB_9132	Contig	59	113214	2878506	37.0	99.62	0.04	derived_species_match	99.96	not provided	Food: Mashed potatoes	not provided
+GCF_060252515.1	L_ivanovii	near_neighbour	Listeria ivanovii	HPB_9121	Contig	117	57611	2874965	37.0	99.62	0.06	derived_species_match	99.96	not provided	Environmental: Sheep	not provided
+GCF_000148995.1	L_grayi	near_neighbour	Listeria grayi DSM 20601	DSM 20601	Scaffold	6	982217	2598321	41.5	83.27	3.86	species_match	99.61	not provided	missing	not provided
+GCF_014226885.1	L_grayi	near_neighbour	Listeria grayi	FSL L7-0751	Contig	20	386710	2762482	41.5	84.43	6.09	species_match	98.81	USA	soil	2018-08-05
+GCF_042434155.1	L_grayi	near_neighbour	Listeria grayi	NCAIM B.01372	Contig	29	330686	2713698	41.5	83.45	6.19	species_match	99.01	missing	missing	2020
+GCF_060252535.1	L_grayi	near_neighbour	Listeria grayi	HPB_9120	Contig	296	14344	2471955	42.0	82.56	3.86	species_match	99.99	not provided	Clinical: Feces	not provided
+GCF_060255235.1	L_grayi	near_neighbour	Listeria grayi	HPB_30	Contig	14	353142	2704385	41.5	83.45	6.19	species_match	99.01	not provided	Environmental: Corn leaves	not provided
+GCF_014222465.1	L_booriae	near_neighbour	Listeria booriae	FSL L7-1827	Contig	32	468182	3510386	42.0	84.66	12.36	species_match	97.38	USA	soil	2018-11-19
+GCF_014225785.1	L_booriae	near_neighbour	Listeria booriae	FSL L7-1017	Contig	96	683582	3722252	41.5	84.8	13.2	species_match	97.38	USA	soil	2018-08-19
+GCF_014225945.1	L_booriae	near_neighbour	Listeria booriae	FSL L7-0994	Contig	42	237775	3684869	42.0	84.61	12.71	species_match	97.5	USA	soil	2018-08-11
+GCF_014229205.1	L_booriae	near_neighbour	Listeria booriae	FSL L7-0094	Contig	55	171059	3520376	41.5	84.58	12.22	species_match	96.78	USA	soil	2018-05-06
+GCF_014229625.1	L_booriae	near_neighbour	Listeria booriae	FSL L7-0025	Contig	29	344935	3799162	42.0	85.31	13.01	species_match	97.39	USA	soil	2017-11-02
+GCF_000766145.1	L_newyorkensis	near_neighbour	Paenilisteria newyorkensis	FSL M6-0635	Contig	47	168176	3515436	43.0	92.89	5.3	species_match	99.99	USA	Food processing environment	2011-10
+GCF_001050305.1	L_newyorkensis	near_neighbour	Paenilisteria newyorkensis	1903	Scaffold	143	48265	3453086	43.0	92.76	5.74	species_match	99.1	Italy		2012
+GCF_014223525.1	L_newyorkensis	near_neighbour	Paenilisteria newyorkensis	FSL L7-1614	Contig	35	185275	3472102	43.0	92.83	5.38	species_match	96.06	USA	soil	2018-10-20
+GCF_026871175.1	L_newyorkensis	near_neighbour	Paenilisteria newyorkensis	CMB191063	Complete Genome	1	3341532	3341532	43.0	92.89	4.81	species_match	99.95	New Zealand	Marine cockle	2019-07-13
+GCF_900461625.1	L_newyorkensis	near_neighbour	Paenilisteria newyorkensis	NCTC13937	Contig	35	180941	3498471	43.0	92.53	5.29	species_match	99.99	USA	Non-food-contact surface	1900/2015
+GCF_000344175.1	L_fleischmannii	near_neighbour	Listeria fleischmannii subsp. fleischmannii LU2006-1	LU2006-1	Contig	102	48159	2841134	38.5	82.47	5.89	derived_species_match	99.91	Switzerland	cheese	2006
+GCF_001050295.1	L_fleischmannii	near_neighbour	Listeria fleischmannii 1991	1991	Scaffold	42	120013	2792738	38.5	90.89	6.61	derived_species_match	99.94	Italy		2012
+GCF_014223265.1	L_fleischmannii	near_neighbour	Listeria fleischmannii	FSL L7-1641	Contig	37	174999	2790061	38.5	90.4	6.48	derived_species_match	99.83	USA	soil	2018-10-21
+GCF_014223335.1	L_fleischmannii	near_neighbour	Listeria fleischmannii	FSL L7-1629	Contig	76	162151	2919778	38.5	90.91	6.55	derived_species_match	98.98	USA	soil	2018-10-21
+GCF_900452975.1	L_fleischmannii	near_neighbour	Listeria fleischmannii subsp. coloradonensis	NCTC13938	Contig	5	1978099	2875465	38.5	86.72	6.44	subspecies_match	98.97	USA	Pooled soil	2009
+GCF_004363965.1	L_rocourtiae	near_neighbour	Paenilisteria rocourtiae	CECT 7972	Scaffold	50	202069	3187944	40.5	92.97	4.48	species_match	99.94	missing	missing	missing
+GCF_014223435.1	L_rocourtiae	near_neighbour	Paenilisteria rocourtiae	FSL L7-1621	Contig	40	147189	3147698	40.0	93.21	4.09	species_match	98.8	USA	soil	2018-10-21
+GCF_014224555.1	L_rocourtiae	near_neighbour	Paenilisteria rocourtiae	FSL L7-1319	Contig	63	128338	3260061	40.0	93.1	4.63	species_match	99.56	USA	soil	2018-09-30
+GCF_014223975.1	L_aquatica	near_neighbour	Listeria aquatica	FSL L7-1507	Contig	12	564328	2647951	39.5	85.13	6.42	species_match	97.94	USA	soil	2018-10-06
+GCF_051251435.1	L_aquatica	near_neighbour	Listeria aquatica	SM_LAD	Contig	25	285851	2675438	39.5	85.08	6.58	species_match	99.26	Bangladesh	feces	2025-02-22
+GCF_051853115.1	L_aquatica	near_neighbour	Listeria aquatica	24163866-004	Complete Genome	1	2715857	2715857	39.5	82.7	6.6	species_match	97.8	Austria	cheese	2025-01-03
+GCF_055408705.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	B235	Contig	35	210369	2603906	36.0	98.35	0.05	species_match	99.13	USA	ground beef	2025
+GCF_058181735.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	CoH_58_TC_1	Scaffold	220	72968	2627998	36.5	99.02	0.78	species_match	99.15	United Kingdom	Cooked Product sliced, spoiled, batch 4, replicate 4	2024-01-31
+GCF_058190935.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	CoH_131_LAB_4	Scaffold	125	127349	2541219	36.5	99.02	0.56	species_match	99.14	United Kingdom	Cooked Product T40 bulk, batch 3, replicate 2	2024-05-08
+GCF_058192305.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	CoH_115_TC_2	Scaffold	62	165030	2778330	36.0	99.72	2.07	species_match	99.11	United Kingdom	Cooked Product T10 sliced, batch 3, replicate 1	2024-04-11
+GCF_965118925.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	SAF3327	Contig	17	361894	2560559	36.5	99.02	0.26	species_match	98.98	France	bacterial strain isolated from gravelax salmon	2016-01-01
+GCF_047393355.1	Carnobacterium_maltaromaticum	background	Carnobacterium maltaromaticum	SX516	Contig	19	476868	3642961	34.5	96.79	11.02	species_match	99.05	Canada		2022-09
+GCF_047396855.1	Carnobacterium_maltaromaticum	background	Carnobacterium maltaromaticum	TC922	Contig	2	3503666	3611656	34.5	97.72	9.6	species_match	99.06	Canada		2023-03
+GCF_047397045.1	Carnobacterium_maltaromaticum	background	Carnobacterium maltaromaticum	TC1285	Contig	5	3464824	3558592	34.5	98.22	10.24	species_match	99.17	Canada		2023-03
+GCF_049542115.1	Carnobacterium_maltaromaticum	background	Carnobacterium maltaromaticum	2857	Contig	55	156502	3542119	34.5	98.22	9.81	species_match	99.02	Svalbard	Soil, Hans Glacier foreland	2015
+GCF_058215335.1	Carnobacterium_maltaromaticum	background	Carnobacterium maltaromaticum	CoH_131_TC_6	Scaffold	58	286104	3856460	34.5	98.22	10.46	species_match	99.12	United Kingdom	Cooked Product T40 bulk, batch 3, replicate 2	2024-05-08
+GCF_000763435.1	Enterococcus_faecalis	background	Enterococcus faecalis	MA2	Contig	40	225937	2979065	37.5	99.56	0.05	species_match	99.12	China	linezolid-resistant strain isolated from parent strain MA1	2012-03-03
+GCF_004126365.1	Enterococcus_faecalis	background	Enterococcus faecalis	EN208	Contig	39	288365	3090562	37.0	99.33	0.79	species_match	99.04	New Zealand	chicken carcass rinse samples	2006
+GCF_033814055.1	Enterococcus_faecalis	background	Enterococcus faecalis	ES-108-1	Complete Genome	6	3086271	3303246	37.0	99.3	0.45	species_match	99.09	South Korea	Pig rectum feces	2021-07-05
+GCF_900412185.1	Enterococcus_faecalis	background	Enterococcus faecalis		Contig	50	507519	2800815	37.5	99.66	0.83	species_match	98.96			
+GCF_964290135.1	Enterococcus_faecalis	background	Enterococcus faecalis		Contig	3	2834550	3002863	37.0	96.13	0.86	species_match	98.96	Netherlands	equine	2023
+GCF_002558735.1	Bacillus_cereus	background	Bacillus cereus	AFS003289	Scaffold	109	198159	5807580	35.0	98.9	0.06	species_match	97.14	USA	core	2014-04-30
+GCF_002565865.1	Bacillus_cereus	background	Bacillus cereus	AFS076596	Scaffold	85	326895	5739226	35.0	98.64	0.06	species_match	97.19	USA	soil	2014-04-24
+GCF_002583535.1	Bacillus_cereus	background	Bacillus cereus	AFS030046	Scaffold	124	176454	6184419	34.5	98.96	0.19	species_match	97.13	USA	root	2014-05-27
+GCF_026794395.1	Bacillus_cereus	background	Bacillus cereus	CK4F4A-3	Scaffold	277	59691	6069380	34.5	98.97	0.51	species_match	97.0	not collected	soil	not collected
+GCF_062041478.1	Bacillus_cereus	background	Bacillus cereus	BfR-BA-01010	Contig	130	374100	6220231	34.5	98.8	0.53	species_match	98.7	Germany	Sauce	2018-06-01
+GCF_001354515.1	Staphylococcus_aureus	background	Staphylococcus aureus	FL355	Scaffold	32	852415	2772237	32.5	98.66	0.39	species_match	99.93	USA	nasal	2009-05-01
+GCF_033022915.1	Staphylococcus_aureus	background	Staphylococcus aureus	B96	Scaffold	24	442199	2803908	32.5	98.47	0.94	species_match	99.01	China	Burn wound	2022-12-30
+GCF_057653795.1	Staphylococcus_aureus	background	Staphylococcus aureus	PC72	Complete Genome	2	2772555	2799823	33.0	98.21	0.39	species_match	98.98	USA	blood	2021-08-20
+GCF_964302555.1	Staphylococcus_aureus	background	Staphylococcus aureus	MSSA02477	Contig	19	450644	2690334	32.5	98.3	0.39	species_match	99.97	Germany	not provided	2020
+GCF_964303955.1	Staphylococcus_aureus	background	Staphylococcus aureus	MSSA02481	Contig	19	404078	2696957	33.0	98.43	0.62	species_match	97.2	Germany	not provided	2020
+GCF_001981735.1	Latilactobacillus_sakei	background	Latilactobacillus sakei	RI-403	Contig	29	142791	2006960	41.0	98.69	0.11	derived_species_match	99.02	missing	missing	missing
+GCF_023668045.1	Latilactobacillus_sakei	background	Latilactobacillus sakei	TMW 1.2	Contig	72	49108	2024761	40.5	98.69	1.05	derived_species_match	98.48	Spain	Raw sausage	1993
+GCF_031460265.1	Latilactobacillus_sakei	background	Latilactobacillus sakei subsp. sakei	FBL10	Contig	59	138163	2285672	40.5	98.2	0.98	subspecies_match	99.02	South Korea	Saeujeot	2015-05-01
+GCF_055406405.1	Latilactobacillus_sakei	background	Latilactobacillus sakei	E213	Contig	58	128441	2044293	41.0	98.69	0.65	derived_species_match	99.06	USA	ground beef	2025
+GCF_055533495.1	Latilactobacillus_sakei	background	Latilactobacillus sakei	R152	Complete Genome	4	1960435	2169191	41.0	98.69	1.05	derived_species_match	99.0	Finland	Broiler sausage	1989-02-17
+GCF_000761115.1	Lactococcus_lactis	background	Lactococcus lactis	AI06	Complete Genome	1	2398091	2398091	35.0	98.72	1.02	species_match	97.67	Brazil	Mesocarp of Euterpe oleracea	2012-05
+GCF_002441815.1	Lactococcus_lactis	background	Lactococcus lactis subsp. lactis	ATCC 19435	Contig	76	137627	2463410	35.0	96.58	0.98	subspecies_match	99.98	missing	missing	missing
+GCF_014334715.1	Lactococcus_lactis	background	Lactococcus lactis	K_LL005	Complete Genome	1	2375093	2375093	35.0	97.57	0.83	species_match	98.79	South Korea	feces	2016-10-04
+GCF_053581455.1	Lactococcus_lactis	background	Lactococcus lactis	FUA3916	Contig	8	2396399	2701469	35.0	99.71	1.09	derived_species_match	99.1	Zimbabwe	Finger millet malt	2021
+GCF_988236145.1	Lactococcus_lactis	background	Lactococcus lactis	LAC-D-17	Complete Genome	6	2395284	2476417	35.0	99.47	0.52	derived_species_match	97.71	China		2025-01-01
+GCF_001990145.1	Lactiplantibacillus_plantarum	background	Lactiplantibacillus plantarum	RI-113	Complete Genome	7	3249180	3462990	44.5	99.02	1.39	species_match	99.82	missing	fermented salami	missing
+GCF_004123035.1	Lactiplantibacillus_plantarum	background	Lactiplantibacillus plantarum	YW32	Scaffold	99	92334	3167850	44.5	99.35	1.39	species_match	99.11	China	Tibet kefir	2012-08-15
+GCF_047277305.1	Lactiplantibacillus_plantarum	background	Lactiplantibacillus plantarum	ZJ316PV	Complete Genome	5	3269008	3371966	44.5	99.35	1.72	species_match	99.08	China	missing	2024-01-10
+GCF_062107017.1	Lactiplantibacillus_plantarum	background	Lactiplantibacillus plantarum		Contig	92	191748	3292981	44.5	99.02	1.82	species_match	99.1	China	sweet sorghum silage	2015-11-18
+GCF_900289155.1	Lactiplantibacillus_plantarum	background	Lactiplantibacillus plantarum	CECT 8962	Contig	136	103668	3290117	44.5	99.35	1.39	derived_species_match	99.14	Argentina		2011

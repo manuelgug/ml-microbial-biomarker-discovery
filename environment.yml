@@ -1,0 +1,23 @@
+name: ml-biomarker
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - ncbi-datasets-cli=18.*
+  - skani=0.2.2
+  - mlst=2.23
+  - mmseqs2=15.6f452
+  - mafft=7.526
+  - blast=2.16
+  - primer3-py=2.0.3
+  - biopython=1.84
+  - pandas=2.2
+  - numpy=1.26
+  - scipy=1.14
+  - scikit-learn=1.5
+  - xgboost=2.1
+  - shap=0.46
+  - matplotlib=3.9
+  - seaborn=0.13
+  - unzip

@@ -1,0 +1,12 @@
+work/
+work_test/
+.nextflow*
+.conda-env/
+results_test/
+__pycache__/
+*.pyc
+nf_*.log
+results/pipeline_info/
+results/**/*.npz
+results/pangenome/genes.tsv.gz
+results/skani_ani/

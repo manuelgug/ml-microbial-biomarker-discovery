@@ -1,0 +1,359 @@
+accession	label	role	y	set	lineage	ST	clonal_group	taxon_group	organism	strain	country	isolation_source	collection_date	genome_size	n_contigs	median_ani_same_label
+GCF_000196035.1	L_monocytogenes	target	1	discovery	II	35	CG000	Lm lineage II	Listeria monocytogenes EGD-e	EGD-e				2944528	1	98.65
+GCF_000008285.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes serotype 4b str. F2365	4b F2365				2905187	1	94.84
+GCF_000021185.1	L_monocytogenes	target	1	external	III	201	CG002	Lm lineage III	Listeria monocytogenes HCC23	HCC23				2976212	1	94.08
+GCF_000168635.2	L_monocytogenes	target	1	discovery	II	11	CG003	Lm lineage II	Listeria monocytogenes J0161	J0161	missing	missing		3000464	1	98.66
+GCF_000438745.2	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	J1926	USA	food	2002	3009511	2	94.84
+GCF_000513595.1	L_monocytogenes	target	1	discovery	II	292	CG005	Lm lineage II	Listeria monocytogenes serotype 1/2a str. 08-6569	08-6569	Canada	food processing	2008	3032624	1	98.58
+GCF_000726025.1	L_monocytogenes	target	1	discovery	II	635	CG006	Lm lineage II	Listeria monocytogenes	FSL L4-0396	USA	Food Associated Environment	2002-12-16	3068274	19	98.57
+GCF_000726125.1	L_monocytogenes	target	1	discovery	I	5	CG007	Lm lineage I	Listeria monocytogenes	FSL R8-5088	USA	retail deli	2010-04-15	3094716	20	94.96
+GCF_000726845.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	FSL R8-6037	USA	retail deli	2010-08-24	3105395	29	94.85
+GCF_000727145.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	FSL R8-5975	USA	retail deli	2010-08-24	3098160	23	94.85
+GCF_000727305.1	L_monocytogenes	target	1	discovery	I	5	CG007	Lm lineage I	Listeria monocytogenes	FSL R8-6112	USA	retail deli	2010-09-07	3125087	27	94.96
+GCF_000728205.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	FSL R8-7097	USA	retail deli	2010-11-10	3100925	27	94.86
+GCF_001658415.1	L_monocytogenes	target	1	external	II	204	CG008	Lm lineage II	Listeria monocytogenes	UCDL175	United Kingdom	meat environment	2012	3020537	21	98.81
+GCF_001751535.1	L_monocytogenes	target	1	discovery	II	222	CG009	Lm lineage II	Listeria monocytogenes	CFSAN002265	missing	environment	not collected	2945010	21	98.73
+GCF_001759385.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	BCW_2991	missing	missing	not collected	3007415	30	94.95
+GCF_001759945.1	L_monocytogenes	target	1	discovery	I	4	CG010	Lm lineage I	Listeria monocytogenes	NRRL B-33221	missing	missing	missing	2894162	24	94.93
+GCF_001760105.1	L_monocytogenes	target	1	external	III	856	CG011	Lm lineage III	Listeria monocytogenes	NRRL B-33368	missing	4 days old, lung, liver and kidney sample	2003-04-10	2905480	15	94.17
+GCF_001760895.1	L_monocytogenes	target	1	discovery	I	213	CG012	Lm lineage I	Listeria monocytogenes	NRRL B-33600	USA	missing	2005-02-11	2940820	28	94.92
+GCF_001827935.1	L_monocytogenes	target	1	discovery	II	120	CG005	Lm lineage II	Listeria monocytogenes	BCW_4774	missing	missing	not collected	2939871	34	98.65
+GCF_002027935.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	MQ140029	Ireland	blood	2014	2915573	8	98.58
+GCF_002132135.1	L_monocytogenes	target	1	discovery	I	382	CG014	Lm lineage I	Listeria monocytogenes	MOD1_LS998	USA	white peach	2014-07-31	2910785	14	94.95
+GCF_002213605.1	L_monocytogenes	target	1	discovery	II	292	CG005	Lm lineage II	Listeria monocytogenes serotype 1/2a str. 08-7374	08-7374	Canada	meat	2008	2999326	1	98.58
+GCF_002222685.1	L_monocytogenes	target	1	external	I	663	CG015	Lm lineage I	Listeria monocytogenes	PNUSAL001228	USA	Blood, NOS	2014-12	2893357	18	94.93
+GCF_002222715.1	L_monocytogenes	target	1	external	I	663	CG015	Lm lineage I	Listeria monocytogenes	WAPHL_LIS_A00034	USA	environmental swab	2010-03-09	2898229	29	94.94
+GCF_002444915.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	CFSAN049243	Italy	blood	2013	2985849	25	94.92
+GCF_002445665.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN046090	Italy	salami paste production	2010	3049672	126	98.38
+GCF_002523205.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN046085	Italy	salami paste production	2010	3009909	29	98.66
+GCF_002523265.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN045781	Italy	bacon	2012-04	3066918	53	98.65
+GCF_002525335.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN044747	Italy	minced meat	2003	2949029	20	98.73
+GCF_002526815.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN045935	Italy	cured sausage	2012-12	2992888	27	98.61
+GCF_002529905.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN046038	Italy	thermized milk cheese	2011-08	2999398	29	98.61
+GCF_002530165.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN046025	Italy	raw milk	2011-03	3071691	26	98.57
+GCF_002915765.1	L_monocytogenes	target	1	discovery	I	87	CG016	Lm lineage I	Listeria monocytogenes	CDPHFDLB-FM17-00126	USA	environmental swab	2017-10	2970006	18	94.93
+GCF_002915815.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	CDPHFDLB-FM17-00121	USA	environmental swab	2017-10	3064971	22	94.97
+GCF_002916215.1	L_monocytogenes	target	1	external	II	321	CG018	Lm lineage II	Listeria monocytogenes	CDPHFDLB-F15M02769	USA	environmental swab	2015-09	3039213	20	98.7
+GCF_003011555.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	p963-1	Canada	Slaughterhouse-environment	2011-02-26	3036917	49	98.75
+GCF_003011655.1	L_monocytogenes	target	1	external	I	5	CG019	Lm lineage I	Listeria monocytogenes	p971-1	Canada	Slaughterhouse-environment	2011-03-19	3141361	19	94.96
+GCF_003054735.1	L_monocytogenes	target	1	external	I	2	CG020	Lm lineage I	Listeria monocytogenes	DFPST0073	USA	milk	missing	3025790	28	94.87
+GCF_003587105.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	N12-0588	Switzerland	blood	2012-04-03	2875350	16	98.75
+GCF_003587515.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	N16-0254	Switzerland	food	2016-02-05	3165966	43	98.5
+GCF_003588145.1	L_monocytogenes	target	1	discovery	II	1305	CG022	Lm lineage II	Listeria monocytogenes	N13-0281	Switzerland	blood	2013-02-19	2936748	13	98.61
+GCF_003588385.1	L_monocytogenes	target	1	external	II	37	CG023	Lm lineage II	Listeria monocytogenes	N12-1639	Switzerland	meat	2012-08-28	2890846	17	98.61
+GCF_003589085.1	L_monocytogenes	target	1	discovery	II	738	CG022	Lm lineage II	Listeria monocytogenes	N11-2554	Switzerland	meat	2011-11-22	2931434	13	98.61
+GCF_003589265.1	L_monocytogenes	target	1	discovery	II	742	CG005	Lm lineage II	Listeria monocytogenes	N11-2039	Switzerland	missing	2011-07-17	3042416	18	98.61
+GCF_003589425.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	N11-1837	Switzerland	blood	2011-07-13	2967404	14	98.7
+GCF_003589445.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	N11-1698	Switzerland	meat	2011-08-18	3035575	20	98.65
+GCF_003606585.1	L_monocytogenes	target	1	discovery	I	219	CG024	Lm lineage I	Listeria monocytogenes	PNUSAL000363	USA	stool	2013-10	2925962	22	94.94
+GCF_003606915.1	L_monocytogenes	target	1	discovery	II	834	CG025	Lm lineage II	Listeria monocytogenes	PNUSAL000115	USA	CSF	2013-07	2886116	18	98.75
+GCF_003607305.1	L_monocytogenes	target	1	discovery	I	363	CG026	Lm lineage I	Listeria monocytogenes	PNUSAL000246	USA	placenta	2013-09	2926155	19	94.96
+GCF_003607375.1	L_monocytogenes	target	1	discovery	I	631	CG010	Lm lineage I	Listeria monocytogenes	PNUSAL000089	USA	missing	2013-05	2875044	20	94.85
+GCF_003608135.1	L_monocytogenes	target	1	discovery	II	635	CG006	Lm lineage II	Listeria monocytogenes	CFSAN028801	USA	soft ripened cheese	2013-02-25	3116058	20	98.57
+GCF_003608215.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	CFSAN028783	USA	mushroom	2013-01-16	3047353	33	98.73
+GCF_003608975.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	NRRL B-33009	missing	mint	missing	2873466	12	98.66
+GCF_003609155.1	L_monocytogenes	target	1	external	II	321	CG018	Lm lineage II	Listeria monocytogenes	CFSAN022991	USA	skinless hot dog	2014	3031293	21	98.73
+GCF_003703535.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	N13-0836	Switzerland	meat	2013-05-30	3060375	23	98.5
+GCF_008269665.1	L_monocytogenes	target	1	external	III	2304	CG027	Lm lineage III	Listeria monocytogenes	FSL L7-0680	USA	soil	2018-07-20	2937104	13	94.18
+GCF_008269965.1	L_monocytogenes	target	1	external	III	2281	CG028	Lm lineage III	Listeria monocytogenes	FSL L7-0666	USA	soil	2018-07-20	2833670	12	94.18
+GCF_008270775.1	L_monocytogenes	target	1	external	III	1700	CG029	Lm lineage III	Listeria monocytogenes	FSL L7-0403	USA	soil	2018-06-24	2869974	10	94.06
+GCF_008270915.1	L_monocytogenes	target	1	external	III	2272	CG030	Lm lineage III	Listeria monocytogenes	FSL L7-0408	USA	soil	2018-06-24	2844873	12	94.11
+GCF_008754325.1	L_monocytogenes	target	1	discovery	I	87	CG016	Lm lineage I	Listeria monocytogenes	ICDC_LM1220	China	environment	2015	3121460	44	94.96
+GCF_008807255.1	L_monocytogenes	target	1	external	I	2	CG020	Lm lineage I	Listeria monocytogenes	20	Poland	dumplings with meat	missing	3000197	29	94.87
+GCF_008807435.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	13	Poland	minestrone mix	missing	3006852	28	94.94
+GCF_009664755.1	L_monocytogenes	target	1	external	II	14	CG031	Lm lineage II	Listeria monocytogenes	AUSMDU00000235	Australia	missing	2009	3007802	2	98.73
+GCF_009788195.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	ICDC-LM1866	China	feces	2016-03-01	3020306	13	94.96
+GCF_013402195.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	N20-742	Switzerland	missing	2020	2879667	17	94.96
+GCF_013402455.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	N20-0137	Switzerland	missing	2020	2879973	20	94.95
+GCF_014526555.1	L_monocytogenes	target	1	external	III	854	CG032	Lm lineage III	Listeria monocytogenes	2014L-6130	missing	missing	missing	2833139	7	94.06
+GCF_014527245.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	2013L-5275	missing	missing	missing	2878057	13	94.96
+GCF_014983645.1	L_monocytogenes	target	1	external	I	6	CG004	Lm lineage I	Listeria monocytogenes	clinical isolate of L. monocytogenes	Germany	human listeriosis	2018	2996964	2	94.84
+GCF_015352765.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	LM14_82	China	food	2014-08-01	2997351	15	94.96
+GCF_016126225.1	L_monocytogenes	target	1	external	II	novel	CG033	Lm lineage II	Listeria monocytogenes	SLCC0538	Canada	clincial	1957	2891044	24	98.58
+GCF_016612525.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	MF8044	Norway	missing	2012	2956686	14	94.95
+GCF_017115685.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	Marseille-Q0719	Senegal	breast milk	2019-10-15	3104117	14	98.52
+GCF_017115705.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	Marseille-P9669	Mali	breast milk	2019-10-15	3102825	15	98.5
+GCF_017308855.1	L_monocytogenes	target	1	external	I	5	CG019	Lm lineage I	Listeria monocytogenes	LM19056	China	Plant	2019-07-03	3039864	16	94.95
+GCF_017314775.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	Lm_2285	missing	pork salami	2018-05-02	3001532	47	98.57
+GCF_017315045.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	Lm_1791	missing	food processing environment	2016-02-17	3014729	38	98.7
+GCF_018336735.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	MB5	Norway	environmental	2015	2959878	1	98.61
+GCF_018735785.1	L_monocytogenes	target	1	discovery	I	2035	CG024	Lm lineage I	Listeria monocytogenes	LM20	South Korea	tissue	2016-06-08	2915057	1	94.94
+GCF_019265865.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	LM2064	China	Environment	2020-10-21	3080861	16	98.61
+GCF_019740555.1	L_monocytogenes	target	1	discovery	II	19	CG034	Lm lineage II	Listeria monocytogenes	UNITE_641/7I	missing	Cold smoked salmon brine injected	2003-01-01	2946193	40	98.75
+GCF_019740895.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	UNITE_58	missing	Cold smoked salmon brine injected	2003-01-01	3035436	38	94.97
+GCF_020179175.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	S14_L003	Russia	fish, semi-finished product	2016-09	3016516	28	98.57
+GCF_020179335.1	L_monocytogenes	target	1	external	II	101	CG035	Lm lineage II	Listeria monocytogenes	S19_L001	Russia	herring	2016-03	3003036	24	98.66
+GCF_021197735.1	L_monocytogenes	target	1	external	II	20	CG036	Lm lineage II	Listeria monocytogenes	D75L	Norway	teat swab	2020-01-07	2916866	17	98.7
+GCF_021198395.1	L_monocytogenes	target	1	discovery	II	394	CG037	Lm lineage II	Listeria monocytogenes	D205L	Norway	Silage	2020-06-09	2982159	20	98.61
+GCF_021198585.1	L_monocytogenes	target	1	external	II	451	CG038	Lm lineage II	Listeria monocytogenes	D201L	Norway	Milk filter	2020-06-23	2921474	12	98.61
+GCF_022095975.1	L_monocytogenes	target	1	external	II	14	CG031	Lm lineage II	Listeria monocytogenes	716/5,1	not applicable	not applicable	2015	3052043	32	98.65
+GCF_022096095.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	917/4	not applicable	not applicable	2015	3068531	37	98.53
+GCF_022130885.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	TE_EpiCl_144	missing	Environment	2016	2932124	38	98.73
+GCF_022499925.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	14SEL862LM	France	food	2018	2971814	37	94.97
+GCF_022500055.1	L_monocytogenes	target	1	discovery	II	31	CG039	Lm lineage II	Listeria monocytogenes	10CEB366LM	France	food	2018	3085862	57	98.66
+GCF_022507785.1	L_monocytogenes	target	1	discovery	II	26	CG040	Lm lineage II	Listeria monocytogenes	1959/2	not applicable	not applicable	2014	2953456	17	98.73
+GCF_022683085.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	L834	Denmark	pork	2019-09-23	2966021	34	98.75
+GCF_022683365.1	L_monocytogenes	target	1	discovery	I	4	CG010	Lm lineage I	Listeria monocytogenes	L680	Netherlands	pork	2019-05-15	2878280	26	94.96
+GCF_022684535.1	L_monocytogenes	target	1	external	II	321	CG018	Lm lineage II	Listeria monocytogenes	L1661	Australia	beef	2020-07-22	3034157	16	98.65
+GCF_023284525.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.312882.1.42	missing	food producing environment surface	2021-05-13	2959911	27	94.93
+GCF_023284865.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.312882.1.23	missing	food producing environment surface	2020-07-25	2960747	31	94.95
+GCF_023284885.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.312882.1.22	missing	food producing environment surface	2020-07-25	2960233	30	94.95
+GCF_023285065.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.312882.1.14	missing	food producing environment surface	2020-07-25	2998733	24	94.95
+GCF_023285545.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.305806.1.15	missing	food producing environment surface	2020-07-16	2896188	17	94.93
+GCF_023285745.1	L_monocytogenes	target	1	discovery	I	2801	CG041	Lm lineage I	Listeria monocytogenes	2021.TE.300924.1.5	missing	food producing environment surface	2020-07-16	2898110	40	94.85
+GCF_023838965.1	L_monocytogenes	target	1	discovery	I	1166	CG016	Lm lineage I	Listeria monocytogenes	ICDC_LM1540	China	fish viscera	2015	2966401	14	94.95
+GCF_023839245.1	L_monocytogenes	target	1	discovery	I	1166	CG016	Lm lineage I	Listeria monocytogenes	ICDC_LM1525	China	aquarium water	2015	2966490	17	94.95
+GCF_024703095.1	L_monocytogenes	target	1	discovery	I	3	CG017	Lm lineage I	Listeria monocytogenes	20153	Greece	Greek mizithra cheese	2016-11	2984202	16	94.96
+GCF_029872415.2	L_monocytogenes	target	1	external	II	37	CG023	Lm lineage II	Listeria monocytogenes	GIMC2071:Lmc9864	Russia	beef cheek	2021-02-24	2948202	1	98.51
+GCF_030069855.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	CrieF605	Russia	food	2020-07-20	2991334	17	98.61
+GCF_030210245.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	LMQ19	South Korea	slaughterhouse carcass	2017-05-22	2960140	19	98.66
+GCF_030210595.1	L_monocytogenes	target	1	external	II	novel	CG033	Lm lineage II	Listeria monocytogenes	LMQ29	South Korea	pig slaughterhouse hall floor	2020-07-21	2931578	15	98.61
+GCF_030210755.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	LMQ35	South Korea	pig slaughterhouse drain	2021-07-14	2963909	19	98.7
+GCF_030480725.1	L_monocytogenes	target	1	discovery	I	224	CG042	Lm lineage I	Listeria monocytogenes	LM22	China	cerebrospinal fluid	2018-11	2860336	7	94.96
+GCF_030480895.1	L_monocytogenes	target	1	external	II	504	CG043	Lm lineage II	Listeria monocytogenes	LM37	China	blood	2022-09	2975526	10	98.7
+GCF_031843125.1	L_monocytogenes	target	1	external	II	1384	CG036	Lm lineage II	Listeria monocytogenes	UTK S2-0021	USA	soil	2022-09	2843622	14	98.75
+GCF_034653835.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	AL10	Lebanon	cheese	2017-04-17	3109674	37	98.52
+GCF_036236355.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	NewTec_Lm-1704	Spain	pork processing facility drain	2019-01-22	2993599	33	98.66
+GCF_036492575.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	T4_E_2E6-Lm4	United Kingdom	Food factory - non-food contact	2022-04-21	2997567	18	98.61
+GCF_036813695.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	8	China	cerebrospinal fluid, blood	2015	2958451	29	98.65
+GCF_036814555.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	45	China	chicken	2020-02-12	3062083	103	98.61
+GCF_036814905.1	L_monocytogenes	target	1	discovery	II	8	CG005	Lm lineage II	Listeria monocytogenes	2	China	liangpi chinese salad	2019	2969429	25	98.66
+GCF_038377325.1	L_monocytogenes	target	1	discovery	I	87	CG016	Lm lineage I	Listeria monocytogenes	18LM001	China	not collected	2018	2965065	14	94.93
+GCF_038380965.1	L_monocytogenes	target	1	discovery	I	619	CG044	Lm lineage I	Listeria monocytogenes	22LM001	China	not collected	2022	2961517	18	94.97
+GCF_040906205.1	L_monocytogenes	target	1	discovery	I	219	CG024	Lm lineage I	Listeria monocytogenes	PS02306	USA	Food processing	2022-02-13	2892302	22	94.95
+GCF_040906305.1	L_monocytogenes	target	1	external	III	1516	CG045	Lm lineage III	Listeria monocytogenes	PS02012	USA	Food processing	2021-12-08	2890713	21	94.31
+GCF_040906585.1	L_monocytogenes	target	1	external	III	3068	CG046	Lm lineage III	Listeria monocytogenes	PS01234	USA	Food processing	2021-01-26	2854617	21	94.3
+GCF_041199895.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	AM3	South Africa	beef meat	2021-10-21	3108676	128	94.47
+GCF_041417855.1	L_monocytogenes	target	1	discovery	II	8	CG005	Lm lineage II	Listeria monocytogenes	1_13	China	food	2024-05-31	3009166	22	98.61
+GCF_041417955.1	L_monocytogenes	target	1	discovery	I	87	CG016	Lm lineage I	Listeria monocytogenes	1_6	China	food	2024-05-31	2917081	15	94.95
+GCF_041753735.1	L_monocytogenes	target	1	discovery	I	330	CG047	Lm lineage I	Listeria monocytogenes	N24-0306	Switzerland	food	2024-02-16	3098712	2	94.94
+GCF_041756895.1	L_monocytogenes	target	1	external	I	388	CG048	Lm lineage I	Listeria monocytogenes	N22-0795	Switzerland	blood	2022-04-29	2917118	1	94.94
+GCF_042136305.1	L_monocytogenes	target	1	discovery	II	8	CG005	Lm lineage II	Listeria monocytogenes	GIMC2185:LmcZhH_4	Russia	blood	2024-06-26	2919267	23	98.65
+GCF_044441485.1	L_monocytogenes	target	1	discovery	II	8	CG005	Lm lineage II	Listeria monocytogenes	MF8432	Norway	food processing environment	2023	2955131	16	98.65
+GCF_047944705.1	L_monocytogenes	target	1	discovery	II	novel	CG013	Lm lineage II	Listeria monocytogenes	N23-3164	Switzerland	food	2024	2872565	11	98.65
+GCF_048156405.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	S2020050	China	food	2020	2977088	17	98.58
+GCF_048319905.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	LM21	South Korea		2016-06-16	2969240	1	98.73
+GCF_048630515.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	757923	United Kingdom	food	2019-06-01	3024631	2	98.61
+GCF_051060745.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	GIMC2058:LmcH67-4	Russia	throat swab	2020-11-12	2875548	17	94.95
+GCF_052779925.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	Lm_406	Germany	Wastewater treatment plant	2023-08-21	2945406	1	94.85
+GCF_052809925.1	L_monocytogenes	target	1	discovery	I	224	CG042	Lm lineage I	Listeria monocytogenes	Lm_151	Germany	Wastewater treatment plant	2023-02-27	2950327	1	94.96
+GCF_052810485.1	L_monocytogenes	target	1	external	II	173	CG049	Lm lineage II	Listeria monocytogenes	Lm_142	Germany	Wastewater treatment plant	2023-02-20	3002764	1	98.6
+GCF_052811925.1	L_monocytogenes	target	1	discovery	I	224	CG042	Lm lineage I	Listeria monocytogenes	Lm_090	Germany	Wastewater treatment plant	2023-01-23	2950327	1	94.96
+GCF_052814775.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	18-00258	Germany	blood	2018	3028444	1	98.58
+GCF_052818725.1	L_monocytogenes	target	1	discovery	II	403	CG022	Lm lineage II	Listeria monocytogenes	21-05647	Germany	cerebrospinal fluid	2021	2919500	1	98.65
+GCF_053413955.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	AM041	missing	missing	missing	3012763	25	98.65
+GCF_054870645.1	L_monocytogenes	target	1	external	II	37	CG023	Lm lineage II	Listeria monocytogenes	22	Russia	raw cream	2023-02-01	2887242	17	98.61
+GCF_054870705.1	L_monocytogenes	target	1	external	II	101	CG035	Lm lineage II	Listeria monocytogenes	154809	Russia	frozen cod fillet	2023-08	2973781	26	98.81
+GCF_054877445.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	191717	Russia	boneless poultry meat	2022-12	3038320	25	98.61
+GCF_055775725.1	L_monocytogenes	target	1	discovery	I	382	CG014	Lm lineage I	Listeria monocytogenes	BfR L1558	Germany	Fish product	not collected	2914387	19	94.88
+GCF_056241085.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	Lm_333	Germany	Wastewater treatment plant	2023-07-10	2945489	1	94.85
+GCF_056683355.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	L4	Philippines		2024-11-22	3037145	13	98.58
+GCF_057553555.1	L_monocytogenes	target	1	discovery	I	382	CG014	Lm lineage I	Listeria monocytogenes	K12	Japan	salmon roe_31	2023	2916717	24	94.93
+GCF_058147325.1	L_monocytogenes	target	1	discovery	II	121	CG021	Lm lineage II	Listeria monocytogenes	Lis-ZJAFU-0007	China	raw meat	2024-04-05	2976833	28	98.61
+GCF_058150415.1	L_monocytogenes	target	1	discovery	II	9	CG000	Lm lineage II	Listeria monocytogenes	20L817	China	pre-made raw pork meat	2020	3113683	3	98.61
+GCF_058536565.1	L_monocytogenes	target	1	discovery	I	4	CG010	Lm lineage I	Listeria monocytogenes		Norway	urban or natural environment	2023	2959583	13	94.94
+GCF_060300695.1	L_monocytogenes	target	1	discovery	I	4	CG010	Lm lineage I	Listeria monocytogenes	475 wild type	Germany	patient	2018	2919614	28	94.94
+GCF_060300895.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes	442 wild type	Germany	Sausage (Mettwurst) finely minced	2019-11	2913293	27	94.85
+GCF_062023797.1	L_monocytogenes	target	1	external	II	novel	CG033	Lm lineage II	Listeria monocytogenes	LM8	China	human body fluid	2025-10-17	2980602	20	98.57
+GCF_900034785.1	L_monocytogenes	target	1	discovery	II	29	CG050	Lm lineage II	Listeria monocytogenes	2842STDY5753879	Netherlands	blood	2006/2012	2871639	10	98.61
+GCF_900074875.1	L_monocytogenes	target	1	discovery	I	1	CG001	Lm lineage I	Listeria monocytogenes		India	blood	2013	2992748	39	94.87
+GCF_965139075.1	L_monocytogenes	target	1	discovery	I	73	CG001	Lm lineage I	Listeria monocytogenes	CIP58.56	not provided		not provided	2876823	15	94.83
+GCF_986271185.1	L_monocytogenes	target	1	discovery	I	328	CG001	Lm lineage I	Listeria monocytogenes		not applicable		not applicable	2979902	1	94.94
+GCF_000195795.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua Clip11262	Clip11262				3093113	2	98.61
+GCF_000960585.1	L_innocua	near_neighbour	0	discovery			CG052	L_innocua	Listeria innocua	9KSM	Austria	food processing environment	2012	2911156	21	98.61
+GCF_004636665.1	L_innocua	near_neighbour	0	discovery			CG053	L_innocua	Listeria innocua	F6217	USA	missing	missing	2855969	1	96.49
+GCF_009807635.1	L_innocua	near_neighbour	0	discovery			CG054	L_innocua	Listeria innocua	LIN182	missing	Chicken, thigh	2016-09	2954459	23	98.65
+GCF_014222995.1	L_innocua	near_neighbour	0	discovery			CG055	L_innocua	Listeria innocua	FSL L7-1670	USA	soil	2018-11-04	2842490	22	96.21
+GCF_014223065.1	L_innocua	near_neighbour	0	external			CG056	L_innocua	Listeria innocua	FSL L7-1663	USA	soil	2018-11-04	2998422	125	95.7
+GCF_014223075.1	L_innocua	near_neighbour	0	discovery			CG057	L_innocua	Listeria innocua	FSL L7-1661	USA	soil	2018-11-04	2890585	11	96.2
+GCF_014223405.1	L_innocua	near_neighbour	0	external			CG058	L_innocua	Listeria innocua	FSL L7-1624	USA	soil	2018-10-21	2861166	19	98.32
+GCF_014226785.1	L_innocua	near_neighbour	0	discovery			CG059	L_innocua	Listeria innocua	FSL L7-0795	USA	soil	2018-08-04	3000907	33	98.3
+GCF_014228215.1	L_innocua	near_neighbour	0	discovery			CG060	L_innocua	Listeria innocua	FSL L7-0317	USA	soil	2018-06-02	2882025	15	98.3
+GCF_014228325.1	L_innocua	near_neighbour	0	discovery			CG061	L_innocua	Listeria innocua	FSL L7-0304	USA	soil	2018-06-03	3077314	28	98.26
+GCF_014228355.1	L_innocua	near_neighbour	0	discovery			CG062	L_innocua	Listeria innocua	FSL L7-0291	USA	soil	2018-05-28	2857661	10	98.36
+GCF_014228445.1	L_innocua	near_neighbour	0	discovery			CG063	L_innocua	Listeria innocua	FSL L7-0280	USA	soil	2018-05-28	2796832	15	98.36
+GCF_014527355.1	L_innocua	near_neighbour	0	external			CG058	L_innocua	Listeria innocua	G2383	missing	missing	missing	2910464	12	98.31
+GCF_015275445.1	L_innocua	near_neighbour	0	discovery			CG064	L_innocua	Listeria innocua	FSL W9-1189	USA	water	2018	2835688	12	98.7
+GCF_015277145.1	L_innocua	near_neighbour	0	discovery			CG064	L_innocua	Listeria innocua	FSL W9-0283	USA	water	2017	2789286	13	98.7
+GCF_015277345.1	L_innocua	near_neighbour	0	discovery			CG065	L_innocua	Listeria innocua	FSL W9-0238	USA	water	2017	2853001	8	98.32
+GCF_016882005.1	L_innocua	near_neighbour	0	discovery			CG066	L_innocua	Listeria innocua	Lin13-009	Australia	Dairy farm	2013	2878607	20	98.28
+GCF_016882025.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	Lin13-011	Australia	Dairy farm	2013	2894891	10	98.66
+GCF_016882045.1	L_innocua	near_neighbour	0	external			CG067	L_innocua	Listeria innocua	Lin13-010	Australia	Dairy farm	2013	2932174	10	96.19
+GCF_016882145.1	L_innocua	near_neighbour	0	external			CG068	L_innocua	Listeria innocua	Lin13-004	Australia	Dairy farm	2013	2819315	11	98.73
+GCF_018440765.1	L_innocua	near_neighbour	0	discovery			CG052	L_innocua	Listeria innocua	UCDL146	United Kingdom	meat environment	2012	3026780	38	98.61
+GCF_024721545.1	L_innocua	near_neighbour	0	discovery			CG069	L_innocua	Listeria innocua	2012L-5520	missing	missing	missing	2826835	1	96.62
+GCF_024800705.1	L_innocua	near_neighbour	0	external			CG058	L_innocua	Listeria innocua	F6215	USA	meat	missing	2943855	2	98.31
+GCF_026616355.1	L_innocua	near_neighbour	0	discovery			CG070	L_innocua	Listeria innocua	L57	South Africa	Beef Mince	2017-10-25	2885075	24	98.7
+GCF_026616375.1	L_innocua	near_neighbour	0	discovery			CG070	L_innocua	Listeria innocua	L59	South Africa	Beef Patties	2017-10-25	2884496	21	98.65
+GCF_026616445.1	L_innocua	near_neighbour	0	discovery			CG070	L_innocua	Listeria innocua	L61	South Africa	Beef Biltong	2017-10-25	2885626	25	98.7
+GCF_026616515.1	L_innocua	near_neighbour	0	discovery			CG054	L_innocua	Listeria innocua	L85	South Africa	Beef Minced meat	2017-10-25	2971356	41	98.65
+GCF_026616525.1	L_innocua	near_neighbour	0	discovery			CG070	L_innocua	Listeria innocua	L80	South Africa	Beef Biltong	2017-10-25	2884910	22	98.7
+GCF_026616535.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	L145	South Africa	Beef Minced meat	2017-10-25	2904505	24	98.8
+GCF_026616715.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	L755	South Africa	Beef mince	2017-10-10	2885942	94	98.78
+GCF_026616745.1	L_innocua	near_neighbour	0	discovery			CG071	L_innocua	Listeria innocua	L1221	South Africa	Chicken leg Quarter	2017-11-05	3037956	60	98.52
+GCF_026616845.1	L_innocua	near_neighbour	0	discovery			CG070	L_innocua	Listeria innocua	L18	South Africa	Beef Wors	2017-10-25	2890340	40	98.7
+GCF_027853395.1	L_innocua	near_neighbour	0	discovery			CG072	L_innocua	Listeria innocua	LS50	USA	raw milk: raw sheep's milk	2014	2828895	37	98.75
+GCF_029870605.1	L_innocua	near_neighbour	0	external			CG073	L_innocua	Listeria innocua	MF8051	Norway	food processing environment	2002	2912437	10	98.66
+GCF_029870645.1	L_innocua	near_neighbour	0	external			CG074	L_innocua	Listeria innocua	MF4608	Norway	food processing environment	2012	2845433	15	98.73
+GCF_029872445.1	L_innocua	near_neighbour	0	discovery			CG075	L_innocua	Listeria innocua	MF4386	Norway	food processing environment	2012	2822083	8	98.74
+GCF_029872485.1	L_innocua	near_neighbour	0	discovery			CG075	L_innocua	Listeria innocua	MF4031	Norway	food processing environment	2011	2782850	9	98.74
+GCF_030348085.1	L_innocua	near_neighbour	0	discovery			CG076	L_innocua	Listeria innocua	LI-34	Egypt	Milk and Dairy products	2017	2962763	16	98.3
+GCF_034653195.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	AL22	Lebanon	cheese	2019-05-09	2820943	14	98.61
+GCF_040235195.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	4-99	China	slaughterhouses	2020	2910585	1	98.73
+GCF_042660525.1	L_innocua	near_neighbour	0	discovery			CG077	L_innocua	Listeria innocua	CCUG 15531	missing	missing	2021	2855628	18	98.75
+GCF_045866355.1	L_innocua	near_neighbour	0	discovery			CG065	L_innocua	Listeria innocua	20V-2-1	Japan	frozen corn	2020-12	2987150	86	98.24
+GCF_054881795.1	L_innocua	near_neighbour	0	external			CG073	L_innocua	Listeria innocua	NP5	India	Coriandrum sativum	2023-01-02	2946586	13	98.65
+GCF_060211445.1	L_innocua	near_neighbour	0	discovery			CG077	L_innocua	Listeria innocua	CICC 10416	China	culture collection	2010	2962602	15	98.75
+GCF_060253595.1	L_innocua	near_neighbour	0	discovery			CG054	L_innocua	Listeria innocua	HPB_7457	not provided	Environmental: Food processing plant	not provided	2939412	71	98.72
+GCF_060254135.1	L_innocua	near_neighbour	0	external			CG078	L_innocua	Listeria innocua	HPB_538	not provided	Food: Zucchini	not provided	2821549	29	98.73
+GCF_060256075.1	L_innocua	near_neighbour	0	discovery			CG051	L_innocua	Listeria innocua	HPB_118	not provided	Food: Capicola	not provided	2857823	16	98.68
+GCF_062080491.1	L_innocua	near_neighbour	0	discovery			CG054	L_innocua	Listeria innocua	HPB_9131	not provided	Food: Mashed potatoes	not provided	2857880	154	98.82
+GCF_965118325.1	L_innocua	near_neighbour	0	discovery			CG054	L_innocua	Listeria innocua	EU2172 A	France	bacterial strain isolated from salmon	1998-01-01	2877781	14	98.66
+GCF_014227485.1	L_marthii	near_neighbour	0	external			CG079	L_marthii	Listeria marthii	FSL L7-0515	USA	soil	2018-07-01	2693464	12	98.52
+GCF_014228015.1	L_marthii	near_neighbour	0	external			CG080	L_marthii	Listeria marthii	FSL L7-0368	USA	soil	2018-06-07	2780794	9	98.43
+GCF_014228095.1	L_marthii	near_neighbour	0	external			CG081	L_marthii	Listeria marthii	FSL L7-0350	USA	soil	2018-06-05	2733216	10	98.3
+GCF_014228185.1	L_marthii	near_neighbour	0	external			CG082	L_marthii	Listeria marthii	FSL L7-0329	USA	soil	2018-06-05	2721609	9	98.32
+GCF_014228195.1	L_marthii	near_neighbour	0	external			CG083	L_marthii	Listeria marthii	FSL L7-0331	USA	soil	2018-06-05	2708141	11	98.31
+GCF_015274875.1	L_marthii	near_neighbour	0	external			CG084	L_marthii	Listeria marthii	FSL W9-1346	USA	water	2018	2814287	16	98.46
+GCF_015275295.1	L_marthii	near_neighbour	0	external			CG085	L_marthii	Listeria marthii	FSL W9-1217	USA	water	2018	2736772	7	98.5
+GCF_015275885.1	L_marthii	near_neighbour	0	external			CG086	L_marthii	Listeria marthii	FSL W9-0752	USA	water	2017	2741215	10	98.5
+GCF_015275895.1	L_marthii	near_neighbour	0	external			CG087	L_marthii	Listeria marthii	FSL W9-0663	USA	water	2017	2726587	8	98.49
+GCF_015275985.1	L_marthii	near_neighbour	0	external			CG087	L_marthii	Listeria marthii	FSL W9-0646	USA	water	2017	2726433	9	98.49
+GCF_015276265.1	L_marthii	near_neighbour	0	external			CG088	L_marthii	Listeria marthii	FSL W9-0603	USA	water	2017	2905268	12	98.52
+GCF_015276435.1	L_marthii	near_neighbour	0	external			CG089	L_marthii	Listeria marthii	FSL W9-0586	USA	water	2017	2749854	20	98.54
+GCF_015276655.1	L_marthii	near_neighbour	0	external			CG090	L_marthii	Listeria marthii	FSL W9-0526	USA	water	2017	2738471	9	98.51
+GCF_015277225.1	L_marthii	near_neighbour	0	external			CG091	L_marthii	Listeria marthii	FSL W9-0242	USA	water	2017	2730046	10	98.52
+GCF_017363645.1	L_marthii	near_neighbour	0	external			CG092	L_marthii	Listeria marthii	2012L-5524	USA	environmental	missing	2737526	8	98.47
+GCF_014224285.1	L_cossartiae	near_neighbour	0	external			CG093	L_cossartiae	Listeria cossartiae subsp. cossartiae	FSL L7-1425	USA	soil	2018-10-13	2778324	12	94.72
+GCF_014228605.1	L_cossartiae	near_neighbour	0	external			CG094	L_cossartiae	Listeria cossartiae subsp. cossartiae	FSL L7-0253	USA	soil	2018-05-27	2800390	12	94.51
+GCF_021029975.1	L_cossartiae	near_neighbour	0	external			CG095	L_cossartiae	Listeria cossartiae	UTK_C1-0005-E1	USA	soil	2021-06-16	2861014	15	95.71
+GCF_021029985.1	L_cossartiae	near_neighbour	0	external			CG095	L_cossartiae	Listeria cossartiae	UTK_C1-0002-E1	USA	soil	2021-06-16	2862101	15	95.69
+GCF_031842595.1	L_cossartiae	near_neighbour	0	external			CG096	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0072	USA	soil	2022-09	2745156	9	97.43
+GCF_031842645.1	L_cossartiae	near_neighbour	0	external			CG097	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0065	USA	soil	2022-09	2733931	8	97.61
+GCF_031842755.1	L_cossartiae	near_neighbour	0	external			CG098	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0061	USA	soil	2022-09	2728973	10	97.43
+GCF_031842865.1	L_cossartiae	near_neighbour	0	external			CG099	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0038	USA	soil	2022-09	2732291	8	97.43
+GCF_031842905.1	L_cossartiae	near_neighbour	0	external			CG097	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0030	USA	soil	2022-09	2733816	9	97.61
+GCF_031843065.1	L_cossartiae	near_neighbour	0	external			CG098	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0025	USA	soil	2022-09	2728670	10	97.43
+GCF_031843105.1	L_cossartiae	near_neighbour	0	external			CG096	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0020	USA	soil	2022-09	2859285	10	97.43
+GCF_031843305.1	L_cossartiae	near_neighbour	0	external			CG098	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0006	USA	soil	2022-09	2729613	11	97.41
+GCF_031843325.1	L_cossartiae	near_neighbour	0	external			CG098	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0004	USA	soil	2022-09	2728357	11	97.41
+GCF_031843365.1	L_cossartiae	near_neighbour	0	external			CG096	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0002	USA	soil	2022-09	2860535	10	97.43
+GCF_031843415.1	L_cossartiae	near_neighbour	0	external			CG096	L_cossartiae	Listeria cossartiae subsp. cayugensis	UTK S2-0018	USA	soil	2022-09	2860179	12	97.43
+GCF_014222885.1	L_farberi	near_neighbour	0	discovery			CG100	L_farberi	Listeria farberi	FSL L7-1699	USA	soil	2018-11-12	2991801	86	99.48
+GCF_014222925.1	L_farberi	near_neighbour	0	discovery			CG100	L_farberi	Listeria farberi	FSL L7-1693	USA	soil	2018-11-12	2863364	16	99.73
+GCF_014229295.1	L_farberi	near_neighbour	0	discovery			CG101	L_farberi	Listeria farberi	FSL L7-0083	USA	soil	2018-04-28	2935814	15	99.39
+GCF_014229345.1	L_farberi	near_neighbour	0	discovery			CG102	L_farberi	Listeria farberi	FSL L7-0072	USA	soil	2018-04-28	2948585	14	99.48
+GCF_014223685.1	L_immobilis	near_neighbour	0	discovery			CG103	L_immobilis	Listeria immobilis	FSL L7-1554	USA	soil	2018-10-13	2923001	41	99.04
+GCF_014224035.1	L_immobilis	near_neighbour	0	discovery			CG103	L_immobilis	Listeria immobilis	FSL L7-1485	USA	soil	2018-10-11	2904865	57	99.05
+GCF_014322845.1	L_immobilis	near_neighbour	0	discovery			CG104	L_immobilis	Listeria immobilis	FSL L7-1517	USA	soil	2018-10-10	2972798	33	98.16
+GCF_015274825.1	L_welshimeri	near_neighbour	0	discovery			CG105	L_welshimeri	Listeria welshimeri	FSL W9-1370	USA	water	2018	2838630	12	98.97
+GCF_015275595.1	L_welshimeri	near_neighbour	0	discovery			CG106	L_welshimeri	Listeria welshimeri	FSL W9-1036	USA	water	2018	2869636	21	99.02
+GCF_015275695.1	L_welshimeri	near_neighbour	0	discovery			CG107	L_welshimeri	Listeria welshimeri	FSL W9-0994	USA	water	2018	2860964	91	98.85
+GCF_015275855.1	L_welshimeri	near_neighbour	0	discovery			CG108	L_welshimeri	Listeria welshimeri	FSL W9-0665	USA	water	2017	2845545	26	99.04
+GCF_015276085.1	L_welshimeri	near_neighbour	0	discovery			CG109	L_welshimeri	Listeria welshimeri	FSL W9-0626	USA	water	2017	2880271	30	99.06
+GCF_015276575.1	L_welshimeri	near_neighbour	0	discovery			CG110	L_welshimeri	Listeria welshimeri	FSL W9-0537	USA	water	2017	2892666	12	99.03
+GCF_015276675.1	L_welshimeri	near_neighbour	0	discovery			CG111	L_welshimeri	Listeria welshimeri	FSL W9-0522	USA	water	2017	2809261	16	98.98
+GCF_015277455.1	L_welshimeri	near_neighbour	0	discovery			CG109	L_welshimeri	Listeria welshimeri	FSL W9-0273	USA	water	2017	2878367	28	99.08
+GCF_039668495.1	L_welshimeri	near_neighbour	0	discovery			CG112	L_welshimeri	Listeria welshimeri	2002997-04	Canada	Meat processing plant	2021	2884150	227	99.07
+GCF_054870805.1	L_welshimeri	near_neighbour	0	discovery			CG113	L_welshimeri	Listeria welshimeri	109	Russia	minced meat	2023-04-28	2784936	14	99.0
+GCF_054877295.1	L_welshimeri	near_neighbour	0	discovery			CG114	L_welshimeri	Listeria welshimeri	194973	Russia	frozen chicken sausages	2022-12	2807068	20	99.03
+GCF_059693185.1	L_welshimeri	near_neighbour	0	discovery			CG115	L_welshimeri	Listeria welshimeri	GIMC2049:LmcC11	Russia	meat processing plant	2020	2799555	7	99.02
+GCF_060252375.1	L_welshimeri	near_neighbour	0	discovery			CG116	L_welshimeri	Listeria welshimeri	HPB_92	not provided	Food: Meat	not provided	2732099	111	99.16
+GCF_061311935.1	L_welshimeri	near_neighbour	0	discovery			CG108	L_welshimeri	Listeria welshimeri	FSL R12-1509	USA	feces	2018/2019	2811549	23	99.07
+GCF_061311995.1	L_welshimeri	near_neighbour	0	discovery			CG108	L_welshimeri	Listeria welshimeri	FSL R12-1508	USA	feces	2018/2019	2811549	23	99.07
+GCF_006339625.1	L_seeligeri	near_neighbour	0	discovery			CG117	L_seeligeri	Listeria seeligeri	RR4	missing	missing	2018-12-29	2872774	12	98.83
+GCF_014225645.1	L_seeligeri	near_neighbour	0	discovery			CG118	L_seeligeri	Listeria seeligeri	FSL L7-1054	USA	soil	2018-08-22	2869455	53	96.46
+GCF_014225665.1	L_seeligeri	near_neighbour	0	discovery			CG119	L_seeligeri	Listeria seeligeri	FSL L7-1051	USA	soil	2018-08-22	2793199	36	96.6
+GCF_014226655.1	L_seeligeri	near_neighbour	0	discovery			CG120	L_seeligeri	Listeria seeligeri	FSL L7-0835	USA	soil	2018-08-09	2821737	24	96.49
+GCF_014228935.1	L_seeligeri	near_neighbour	0	discovery			CG121	L_seeligeri	Listeria seeligeri	FSL L7-0181	USA	soil	2018-05-28	2845264	23	96.55
+GCF_015275765.1	L_seeligeri	near_neighbour	0	discovery			CG122	L_seeligeri	Listeria seeligeri	FSL W9-0993	USA	water	2018	2838443	19	96.79
+GCF_015276375.1	L_seeligeri	near_neighbour	0	discovery			CG122	L_seeligeri	Listeria seeligeri	FSL W9-0592	USA	water	2017	2838313	18	96.66
+GCF_015697685.1	L_seeligeri	near_neighbour	0	discovery			CG123	L_seeligeri	Listeria seeligeri	Sr73	Poland	soil sample from dry pine forest	2017	2927941	2	98.9
+GCF_027863975.1	L_seeligeri	near_neighbour	0	discovery			CG124	L_seeligeri	Listeria seeligeri	LS37	USA	drag swab: produce field	2014	2840636	54	99.0
+GCF_036492025.1	L_seeligeri	near_neighbour	0	discovery			CG125	L_seeligeri	Listeria seeligeri	T4_G_1E24-Lsp1	United Kingdom	Food factory - non-food contact	2022-04-21	2959638	63	98.89
+GCF_036492065.1	L_seeligeri	near_neighbour	0	discovery			CG126	L_seeligeri	Listeria seeligeri	T4_E_1E24-Lm3	United Kingdom	Food factory - non-food contact	2022-04-21	2982303	23	98.94
+GCF_036492325.1	L_seeligeri	near_neighbour	0	discovery			CG127	L_seeligeri	Listeria seeligeri	T0_F_2E6_Lsp1	United Kingdom	Food factory - non-food contact	2021-11-15	2927619	27	98.9
+GCF_036492365.1	L_seeligeri	near_neighbour	0	discovery			CG127	L_seeligeri	Listeria seeligeri	T0_F_1E24_Lps1	United Kingdom	Food factory - non-food contact	2021-11-15	2970142	30	98.9
+GCF_036492475.1	L_seeligeri	near_neighbour	0	discovery			CG125	L_seeligeri	Listeria seeligeri	T0_B_1E24_Lsp1	United Kingdom	Food factory - non-food contact	2021-11-15	2959355	60	98.88
+GCF_060252795.1	L_seeligeri	near_neighbour	0	discovery			CG128	L_seeligeri	Listeria seeligeri	HPB_8602	not provided	Food: Organic mint	not provided	2847009	30	98.97
+GCF_003236405.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv049	China	intestinal content	2015-07-22	2854102	67	99.43
+GCF_003236475.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv053	China	intestinal contents	2015-07-22	2850976	68	99.44
+GCF_003236515.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv050	China	intestinal content	2015-07-22	2850676	64	99.42
+GCF_003236545.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv052	China	intestinal content	2015-07-22	2863860	60	99.46
+GCF_003236675.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv055	China	intestinal content	2015-07-22	2863991	61	99.46
+GCF_003316755.1	L_ivanovii	near_neighbour	0	discovery			CG129	L_ivanovii	Listeria ivanovii	ICDC-Liv047	China	intestine	2015-07-22	2863909	62	99.46
+GCF_014527285.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	H3291	missing	missing	missing	2890803	18	99.97
+GCF_040235225.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	1-1	China	slaughterhouses	2020	2919548	1	99.97
+GCF_041222735.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	F5999	missing	missing	missing	2919548	1	99.97
+GCF_041222745.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii subsp. ivanovii	PNUSAL001964	USA	blood	2015	2928039	1	99.97
+GCF_049897965.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	H3291	missing	missing	missing	2895920	28	99.97
+GCF_049976085.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	F6000	USA	missing	missing	2931624	204	99.94
+GCF_049976095.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	F4084	USA	missing	missing	2890753	25	99.95
+GCF_060252415.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	HPB_9132	not provided	Food: Mashed potatoes	not provided	2878506	59	99.95
+GCF_060252515.1	L_ivanovii	near_neighbour	0	discovery			CG130	L_ivanovii	Listeria ivanovii	HPB_9121	not provided	Environmental: Sheep	not provided	2874965	117	99.96
+GCF_000148995.1	L_grayi	near_neighbour	0	discovery			CG131	L_grayi	Listeria grayi DSM 20601	DSM 20601	not provided	missing	not provided	2598321	6	98.55
+GCF_014226885.1	L_grayi	near_neighbour	0	discovery			CG132	L_grayi	Listeria grayi	FSL L7-0751	USA	soil	2018-08-05	2762482	20	98.48
+GCF_042434155.1	L_grayi	near_neighbour	0	discovery			CG133	L_grayi	Listeria grayi	NCAIM B.01372	missing	missing	2020	2713698	29	98.78
+GCF_060252535.1	L_grayi	near_neighbour	0	discovery			CG131	L_grayi	Listeria grayi	HPB_9120	not provided	Clinical: Feces	not provided	2471955	296	98.96
+GCF_060255235.1	L_grayi	near_neighbour	0	discovery			CG133	L_grayi	Listeria grayi	HPB_30	not provided	Environmental: Corn leaves	not provided	2704385	14	98.73
+GCF_014222465.1	L_booriae	near_neighbour	0	discovery			CG134	L_booriae	Listeria booriae	FSL L7-1827	USA	soil	2018-11-19	3510386	32	97.18
+GCF_014225785.1	L_booriae	near_neighbour	0	discovery			CG135	L_booriae	Listeria booriae	FSL L7-1017	USA	soil	2018-08-19	3722252	96	97.0
+GCF_014225945.1	L_booriae	near_neighbour	0	discovery			CG136	L_booriae	Listeria booriae	FSL L7-0994	USA	soil	2018-08-11	3684869	42	97.03
+GCF_014229205.1	L_booriae	near_neighbour	0	discovery			CG137	L_booriae	Listeria booriae	FSL L7-0094	USA	soil	2018-05-06	3520376	55	96.5
+GCF_014229625.1	L_booriae	near_neighbour	0	discovery			CG138	L_booriae	Listeria booriae	FSL L7-0025	USA	soil	2017-11-02	3799162	29	97.14
+GCF_000766145.1	L_newyorkensis	near_neighbour	0	discovery			CG139	L_newyorkensis	Paenilisteria newyorkensis	FSL M6-0635	USA	Food processing environment	2011-10	3515436	47	99.4
+GCF_001050305.1	L_newyorkensis	near_neighbour	0	discovery			CG140	L_newyorkensis	Paenilisteria newyorkensis	1903	Italy		2012	3453086	143	98.96
+GCF_014223525.1	L_newyorkensis	near_neighbour	0	discovery			CG141	L_newyorkensis	Paenilisteria newyorkensis	FSL L7-1614	USA	soil	2018-10-20	3472102	35	95.98
+GCF_026871175.1	L_newyorkensis	near_neighbour	0	discovery			CG142	L_newyorkensis	Paenilisteria newyorkensis	CMB191063	New Zealand	Marine cockle	2019-07-13	3341532	1	99.3
+GCF_900461625.1	L_newyorkensis	near_neighbour	0	discovery			CG139	L_newyorkensis	Paenilisteria newyorkensis	NCTC13937	USA	Non-food-contact surface	1900/2015	3498471	35	99.34
+GCF_000344175.1	L_fleischmannii	near_neighbour	0	discovery			CG143	L_fleischmannii	Listeria fleischmannii subsp. fleischmannii LU2006-1	LU2006-1	Switzerland	cheese	2006	2841134	102	95.82
+GCF_001050295.1	L_fleischmannii	near_neighbour	0	discovery			CG143	L_fleischmannii	Listeria fleischmannii 1991	1991	Italy		2012	2792738	42	95.8
+GCF_014223265.1	L_fleischmannii	near_neighbour	0	discovery			CG144	L_fleischmannii	Listeria fleischmannii	FSL L7-1641	USA	soil	2018-10-21	2790061	37	97.3
+GCF_014223335.1	L_fleischmannii	near_neighbour	0	discovery			CG145	L_fleischmannii	Listeria fleischmannii	FSL L7-1629	USA	soil	2018-10-21	2919778	76	97.41
+GCF_900452975.1	L_fleischmannii	near_neighbour	0	discovery			CG146	L_fleischmannii	Listeria fleischmannii subsp. coloradonensis	NCTC13938	USA	Pooled soil	2009	2875465	5	97.29
+GCF_004363965.1	L_rocourtiae	near_neighbour	0	discovery			CG147	L_rocourtiae	Paenilisteria rocourtiae	CECT 7972	missing	missing	missing	3187944	50	99.28
+GCF_014223435.1	L_rocourtiae	near_neighbour	0	discovery			CG148	L_rocourtiae	Paenilisteria rocourtiae	FSL L7-1621	USA	soil	2018-10-21	3147698	40	98.87
+GCF_014224555.1	L_rocourtiae	near_neighbour	0	discovery			CG149	L_rocourtiae	Paenilisteria rocourtiae	FSL L7-1319	USA	soil	2018-09-30	3260061	63	99.18
+GCF_014223975.1	L_aquatica	near_neighbour	0	discovery			CG150	L_aquatica	Listeria aquatica	FSL L7-1507	USA	soil	2018-10-06	2647951	12	97.9
+GCF_051251435.1	L_aquatica	near_neighbour	0	discovery			CG151	L_aquatica	Listeria aquatica	SM_LAD	Bangladesh	feces	2025-02-22	2675438	25	97.65
+GCF_051853115.1	L_aquatica	near_neighbour	0	discovery			CG152	L_aquatica	Listeria aquatica	24163866-004	Austria	cheese	2025-01-03	2715857	1	97.88
+GCF_055408705.1	Brochothrix_thermosphacta	background	0	discovery			CG153	Brochothrix_thermosphacta	Brochothrix thermosphacta	B235	USA	ground beef	2025	2603906	35	99.03
+GCF_058181735.1	Brochothrix_thermosphacta	background	0	discovery			CG154	Brochothrix_thermosphacta	Brochothrix thermosphacta	CoH_58_TC_1	United Kingdom	Cooked Product sliced, spoiled, batch 4, replicate 4	2024-01-31	2627998	220	98.98
+GCF_058190935.1	Brochothrix_thermosphacta	background	0	discovery			CG155	Brochothrix_thermosphacta	Brochothrix thermosphacta	CoH_131_LAB_4	United Kingdom	Cooked Product T40 bulk, batch 3, replicate 2	2024-05-08	2541219	125	99.04
+GCF_058192305.1	Brochothrix_thermosphacta	background	0	discovery			CG156	Brochothrix_thermosphacta	Brochothrix thermosphacta	CoH_115_TC_2	United Kingdom	Cooked Product T10 sliced, batch 3, replicate 1	2024-04-11	2778330	62	98.94
+GCF_965118925.1	Brochothrix_thermosphacta	background	0	discovery			CG157	Brochothrix_thermosphacta	Brochothrix thermosphacta	SAF3327	France	bacterial strain isolated from gravelax salmon	2016-01-01	2560559	17	98.98
+GCF_047393355.1	Carnobacterium_maltaromaticum	background	0	discovery			CG158	Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	SX516	Canada		2022-09	3642961	19	98.82
+GCF_047396855.1	Carnobacterium_maltaromaticum	background	0	discovery			CG159	Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	TC922	Canada		2023-03	3611656	2	98.56
+GCF_047397045.1	Carnobacterium_maltaromaticum	background	0	discovery			CG160	Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	TC1285	Canada		2023-03	3558592	5	98.92
+GCF_049542115.1	Carnobacterium_maltaromaticum	background	0	discovery			CG161	Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	2857	Svalbard	Soil, Hans Glacier foreland	2015	3542119	55	98.79
+GCF_058215335.1	Carnobacterium_maltaromaticum	background	0	discovery			CG162	Carnobacterium_maltaromaticum	Carnobacterium maltaromaticum	CoH_131_TC_6	United Kingdom	Cooked Product T40 bulk, batch 3, replicate 2	2024-05-08	3856460	58	98.69
+GCF_000763435.1	Enterococcus_faecalis	background	0	discovery			CG163	Enterococcus_faecalis	Enterococcus faecalis	MA2	China	linezolid-resistant strain isolated from parent strain MA1	2012-03-03	2979065	40	98.86
+GCF_004126365.1	Enterococcus_faecalis	background	0	discovery			CG164	Enterococcus_faecalis	Enterococcus faecalis	EN208	New Zealand	chicken carcass rinse samples	2006	3090562	39	98.89
+GCF_033814055.1	Enterococcus_faecalis	background	0	discovery			CG165	Enterococcus_faecalis	Enterococcus faecalis	ES-108-1	South Korea	Pig rectum feces	2021-07-05	3303246	6	98.94
+GCF_900412185.1	Enterococcus_faecalis	background	0	discovery			CG166	Enterococcus_faecalis	Enterococcus faecalis					2800815	50	98.88
+GCF_964290135.1	Enterococcus_faecalis	background	0	discovery			CG167	Enterococcus_faecalis	Enterococcus faecalis		Netherlands	equine	2023	3002863	3	98.84
+GCF_002558735.1	Bacillus_cereus	background	0	discovery			CG168	Bacillus_cereus	Bacillus cereus	AFS003289	USA	core	2014-04-30	5807580	109	98.5
+GCF_002565865.1	Bacillus_cereus	background	0	discovery			CG169	Bacillus_cereus	Bacillus cereus	AFS076596	USA	soil	2014-04-24	5739226	85	98.38
+GCF_002583535.1	Bacillus_cereus	background	0	discovery			CG170	Bacillus_cereus	Bacillus cereus	AFS030046	USA	root	2014-05-27	6184419	124	98.43
+GCF_026794395.1	Bacillus_cereus	background	0	discovery			CG171	Bacillus_cereus	Bacillus cereus	CK4F4A-3	not collected	soil	not collected	6069380	277	97.92
+GCF_062041478.1	Bacillus_cereus	background	0	discovery			CG172	Bacillus_cereus	Bacillus cereus	BfR-BA-01010	Germany	Sauce	2018-06-01	6220231	130	97.01
+GCF_001354515.1	Staphylococcus_aureus	background	0	discovery			CG173	Staphylococcus_aureus	Staphylococcus aureus	FL355	USA	nasal	2009-05-01	2772237	32	98.88
+GCF_033022915.1	Staphylococcus_aureus	background	0	discovery			CG174	Staphylococcus_aureus	Staphylococcus aureus	B96	China	Burn wound	2022-12-30	2803908	24	98.94
+GCF_057653795.1	Staphylococcus_aureus	background	0	discovery			CG175	Staphylococcus_aureus	Staphylococcus aureus	PC72	USA	blood	2021-08-20	2799823	2	98.86
+GCF_964302555.1	Staphylococcus_aureus	background	0	discovery			CG176	Staphylococcus_aureus	Staphylococcus aureus	MSSA02477	Germany	not provided	2020	2690334	19	99.02
+GCF_964303955.1	Staphylococcus_aureus	background	0	discovery			CG177	Staphylococcus_aureus	Staphylococcus aureus	MSSA02481	Germany	not provided	2020	2696957	19	97.58
+GCF_001981735.1	Latilactobacillus_sakei	background	0	discovery			CG178	Latilactobacillus_sakei	Latilactobacillus sakei	RI-403	missing	missing	missing	2006960	29	97.74
+GCF_023668045.1	Latilactobacillus_sakei	background	0	discovery			CG179	Latilactobacillus_sakei	Latilactobacillus sakei	TMW 1.2	Spain	Raw sausage	1993	2024761	72	98.06
+GCF_031460265.1	Latilactobacillus_sakei	background	0	discovery			CG180	Latilactobacillus_sakei	Latilactobacillus sakei subsp. sakei	FBL10	South Korea	Saeujeot	2015-05-01	2285672	59	97.5
+GCF_055406405.1	Latilactobacillus_sakei	background	0	discovery			CG181	Latilactobacillus_sakei	Latilactobacillus sakei	E213	USA	ground beef	2025	2044293	58	97.91
+GCF_055533495.1	Latilactobacillus_sakei	background	0	discovery			CG182	Latilactobacillus_sakei	Latilactobacillus sakei	R152	Finland	Broiler sausage	1989-02-17	2169191	4	98.23
+GCF_000761115.1	Lactococcus_lactis	background	0	discovery			CG183	Lactococcus_lactis	Lactococcus lactis	AI06	Brazil	Mesocarp of Euterpe oleracea	2012-05	2398091	1	97.62
+GCF_002441815.1	Lactococcus_lactis	background	0	discovery			CG184	Lactococcus_lactis	Lactococcus lactis subsp. lactis	ATCC 19435	missing	missing	missing	2463410	76	98.1
+GCF_014334715.1	Lactococcus_lactis	background	0	discovery			CG185	Lactococcus_lactis	Lactococcus lactis	K_LL005	South Korea	feces	2016-10-04	2375093	1	98.13
+GCF_053581455.1	Lactococcus_lactis	background	0	discovery			CG186	Lactococcus_lactis	Lactococcus lactis	FUA3916	Zimbabwe	Finger millet malt	2021	2701469	8	98.22
+GCF_988236145.1	Lactococcus_lactis	background	0	discovery			CG187	Lactococcus_lactis	Lactococcus lactis	LAC-D-17	China		2025-01-01	2476417	6	97.67
+GCF_001990145.1	Lactiplantibacillus_plantarum	background	0	discovery			CG188	Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum	RI-113	missing	fermented salami	missing	3462990	7	98.72
+GCF_004123035.1	Lactiplantibacillus_plantarum	background	0	discovery			CG189	Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum	YW32	China	Tibet kefir	2012-08-15	3167850	99	98.95
+GCF_047277305.1	Lactiplantibacillus_plantarum	background	0	discovery			CG190	Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum	ZJ316PV	China	missing	2024-01-10	3371966	5	99.11
+GCF_062107017.1	Lactiplantibacillus_plantarum	background	0	discovery			CG191	Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum		China	sweet sorghum silage	2015-11-18	3292981	92	98.7
+GCF_900289155.1	Lactiplantibacillus_plantarum	background	0	discovery			CG192	Lactiplantibacillus_plantarum	Lactiplantibacillus plantarum	CECT 8962	Argentina		2011	3290117	136	98.82

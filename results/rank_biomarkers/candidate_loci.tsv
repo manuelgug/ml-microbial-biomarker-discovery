@@ -1,0 +1,11 @@
+locus_id	locus_score	n_specific_kmers	best_kmer_score	gene_level_specific	stability	target_prev	contig	start	end	strand	locus_tag	old_locus_tag	gene	product
+L01_lmo0333	7.255	8	0.9729	True	0.5	0.9741	NC_003210.1	360936	366272	+	lmo0333			internalin
+L02_lmo0017	4.221	6	0.9729	True	0.5	0.9828	NC_003210.1	20308	21426	-	lmo0017			capsule biosynthesis protein CapA
+L03_inlB	3.538	4	0.9729	True	0.5	0.9914	NC_003210.1	457021	458913	+	lmo0434		inlB	internalin B
+L04_lmo2356	3.336	4	0.9729	True	1.0	0.9914	NC_003210.1	2424922	2425533	-	lmo2356			hypothetical protein
+L05_ispH	3.168	4	0.9729	True	1.0	0.9741	NC_003210.1	1483549	1484544	+	lmo1451		ispH	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+L06_lmo0824	2.919	3	0.9729	True	1.0	1.0	NC_003210.1	850216	851184	+	lmo0824			hypothetical protein
+L07_lmo1292	2.919	3	0.9729	True	1.0	1.0	NC_003210.1	1319677	1320375	+	lmo1292			glycerophosphodiester phosphodiesterase
+L08_lmo0834	2.919	3	0.9729	True	0.6	0.9914	NC_003210.1	864824	865537	+	lmo0834			hypothetical protein
+L09_lmo0412	2.919	3	0.9729	True	0.45	0.9741	NC_003210.1	434945	435817	-	lmo0412			hypothetical protein
+L10_lmo1943	2.808	4	0.9729	True	1.0	0.9828	NC_003210.1	2018258	2019265	-	lmo1943			hypothetical protein

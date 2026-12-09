@@ -1,0 +1,13 @@
+kind	scheme	model	n	n_target	sensitivity	specificity	false_pos	false_neg	roc_auc	pr_auc	fp_listeria_nontarget
+gene	clonal_group	l1_logreg	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	clonal_group	linear_svm	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	clonal_group	random_forest	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	clonal_group	xgboost	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	leave_taxon_out	l1_logreg	274	116	0.9828	0.8354	26	2	0.9885	0.9853	26
+gene	leave_taxon_out	linear_svm	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	leave_taxon_out	random_forest	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	leave_taxon_out	xgboost	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	random	l1_logreg	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	random	linear_svm	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	random	random_forest	274	116	1.0	1.0	0	0	1.0	1.0	0
+gene	random	xgboost	274	116	1.0	1.0	0	0	1.0	1.0	0

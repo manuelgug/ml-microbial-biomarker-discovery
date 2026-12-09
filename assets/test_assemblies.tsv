@@ -1,0 +1,39 @@
+accession	label	role	organism	strain	level	n_contigs	contig_n50	genome_size	gc	checkm_completeness	checkm_contamination	ani_status	ani_best	country	isolation_source	collection_date
+GCF_000196035.1	L_monocytogenes	target	Listeria monocytogenes EGD-e	EGD-e	Complete Genome	1	2944528	2944528	38.0	98.58	0.32	species_match	98.93			
+GCF_000008285.1	L_monocytogenes	target	Listeria monocytogenes serotype 4b str. F2365	4b F2365	Complete Genome	1	2905187	2905187	38.0	98.8	0.32	species_match	99.51			
+GCF_000021185.1	L_monocytogenes	target	Listeria monocytogenes HCC23	HCC23	Complete Genome	1	2976212	2976212	38.0	98.12	0.32	species_match	98.57			
+GCF_038380965.1	L_monocytogenes	target	Listeria monocytogenes	22LM001	Contig	18	476807	2961517	38.0	99.17	0.32	species_match	99.37	China	not collected	2022
+GCF_018735785.1	L_monocytogenes	target	Listeria monocytogenes	LM20	Complete Genome	1	2915057	2915057	38.0	99.22	0.32	species_match	99.5	South Korea	tissue	2016-06-08
+GCF_003703535.1	L_monocytogenes	target	Listeria monocytogenes	N13-0836	Contig	23	482471	3060375	38.0	99.15	0.41	species_match	98.58	Switzerland	meat	2013-05-30
+GCF_002916215.1	L_monocytogenes	target	Listeria monocytogenes	CDPHFDLB-F15M02769	Contig	20	528672	3039213	38.0	99.1	0.33	species_match	98.98	USA	environmental swab	2015-09
+GCF_003587105.1	L_monocytogenes	target	Listeria monocytogenes	N12-0588	Contig	16	609818	2875350	38.0	99.1	0.32	species_match	99.95	Switzerland	blood	2012-04-03
+GCF_003589265.1	L_monocytogenes	target	Listeria monocytogenes	N11-2039	Contig	18	439912	3042416	38.0	99.14	0.32	species_match	98.93	Switzerland	missing	2011-07-17
+GCF_001760895.1	L_monocytogenes	target	Listeria monocytogenes	NRRL B-33600	Scaffold	28	354715	2940820	38.0	99.08	0.32	species_match	99.49	USA	missing	2005-02-11
+GCF_031843125.1	L_monocytogenes	target	Listeria monocytogenes	UTK S2-0021	Contig	14	582487	2843622	38.0	99.1	0.32	species_match	98.93	USA	soil	2022-09
+GCF_008269965.1	L_monocytogenes	target	Listeria monocytogenes	FSL L7-0666	Contig	12	1432886	2833670	38.0	98.2	0.41	species_match	98.63	USA	soil	2018-07-20
+GCF_058147325.1	L_monocytogenes	target	Listeria monocytogenes	Lis-ZJAFU-0007	Contig	28	541668	2976833	38.0	98.95	0.41	species_match	98.6	China	raw meat	2024-04-05
+GCF_060300895.1	L_monocytogenes	target	Listeria monocytogenes	442 wild type	Contig	27	475225	2913293	38.0	99.17	0.32	species_match	99.49	Germany	Sausage (Mettwurst) finely minced	2019-11
+GCF_000195795.1	L_innocua	near_neighbour	Listeria innocua Clip11262	Clip11262	Complete Genome	2	3011208	3093113	37.5	99.35	0.09	species_match	99.41			
+GCF_026616525.1	L_innocua	near_neighbour	Listeria innocua	L80	Contig	22	559278	2884910	37.5	99.35	0.25	species_match	98.93	South Africa	Beef Biltong	2017-10-25
+GCF_029870645.1	L_innocua	near_neighbour	Listeria innocua	MF4608	Contig	15	445967	2845433	37.5	99.25	0.23	species_match	98.91	Norway	food processing environment	2012
+GCF_040235195.1	L_innocua	near_neighbour	Listeria innocua	4-99	Complete Genome	1	2910585	2910585	37.5	99.28	0.38	species_match	99.43	China	slaughterhouses	2020
+GCF_965118325.1	L_innocua	near_neighbour	Listeria innocua	EU2172 A	Contig	14	1454727	2877781	37.5	99.35	0.06	species_match	98.91	France	bacterial strain isolated from salmon	1998-01-01
+GCF_009807635.1	L_innocua	near_neighbour	Listeria innocua	LIN182	Contig	23	478551	2954459	37.5	99.35	0.06	species_match	98.92	missing	Chicken, thigh	2016-09
+GCF_014222995.1	L_innocua	near_neighbour	Listeria innocua	FSL L7-1670	Contig	22	475881	2842490	37.5	99.31	0.2	species_match	96.42	USA	soil	2018-11-04
+GCF_054881795.1	L_innocua	near_neighbour	Listeria innocua	NP5	Contig	13	590640	2946586	37.5	99.33	1.03	species_match	98.88	India	Coriandrum sativum	2023-01-02
+GCF_014228185.1	L_marthii	near_neighbour	Listeria marthii	FSL L7-0329	Contig	9	518466	2721609	39.0	97.83	0.36	species_match	98.34	USA	soil	2018-06-05
+GCF_015275885.1	L_marthii	near_neighbour	Listeria marthii	FSL W9-0752	Contig	10	531440	2741215	38.5	97.88	0.1	species_match	98.53	USA	water	2017
+GCF_021029985.1	L_cossartiae	near_neighbour	Listeria cossartiae	UTK_C1-0002-E1	Contig	15	399572	2862101	38.5	97.92	0.09	derived_species_match	96.44	USA	soil	2021-06-16
+GCF_031842865.1	L_cossartiae	near_neighbour	Listeria cossartiae subsp. cayugensis	UTK S2-0038	Contig	8	1379489	2732291	38.5	97.83	0.4	subspecies_match	96.59	USA	soil	2022-09
+GCF_015275855.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0665	Contig	26	225793	2845545	36.0	99.73	0.17	species_match	99.19	USA	water	2017
+GCF_015277455.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0273	Contig	28	263761	2878367	36.0	99.73	0.12	species_match	99.16	USA	water	2017
+GCF_015276675.1	L_welshimeri	near_neighbour	Listeria welshimeri	FSL W9-0522	Contig	16	511713	2809261	36.0	99.73	0.61	species_match	99.21	USA	water	2017
+GCF_014226655.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL L7-0835	Contig	24	225868	2821737	37.0	99.25	0.46	species_match	96.58	USA	soil	2018-08-09
+GCF_015697685.1	L_seeligeri	near_neighbour	Listeria seeligeri	Sr73	Complete Genome	2	2867282	2927941	37.5	99.54	0.27	species_match	97.96	Poland	soil sample from dry pine forest	2017
+GCF_015276375.1	L_seeligeri	near_neighbour	Listeria seeligeri	FSL W9-0592	Contig	18	348594	2838313	37.5	99.28	1.14	species_match	96.57	USA	water	2017
+GCF_003236545.1	L_ivanovii	near_neighbour	Listeria ivanovii	ICDC-Liv052	Contig	60	87279	2863860	37.0	96.01	0.2	derived_species_match	99.5	China	intestinal content	2015-07-22
+GCF_040235225.1	L_ivanovii	near_neighbour	Listeria ivanovii	1-1	Complete Genome	1	2919548	2919548	37.0	99.58	0.04	derived_species_match	99.99	China	slaughterhouses	2020
+GCF_014527285.1	L_ivanovii	near_neighbour	Listeria ivanovii	H3291	Contig	18	553165	2890803	37.0	99.62	0.04	derived_species_match	99.96	missing	missing	missing
+GCF_058190935.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	CoH_131_LAB_4	Scaffold	125	127349	2541219	36.5	99.02	0.56	species_match	99.14	United Kingdom	Cooked Product T40 bulk, batch 3, replicate 2	2024-05-08
+GCF_058181735.1	Brochothrix_thermosphacta	background	Brochothrix thermosphacta	CoH_58_TC_1	Scaffold	220	72968	2627998	36.5	99.02	0.78	species_match	99.15	United Kingdom	Cooked Product sliced, spoiled, batch 4, replicate 4	2024-01-31
+GCF_033814055.1	Enterococcus_faecalis	background	Enterococcus faecalis	ES-108-1	Complete Genome	6	3086271	3303246	37.0	99.3	0.45	species_match	99.09	South Korea	Pig rectum feces	2021-07-05

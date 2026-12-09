@@ -1,0 +1,33 @@
+kind	scheme	model	n	n_target	roc_auc	pr_auc	sensitivity	specificity	false_pos	false_neg	fp_listeria_nontarget
+gene	clonal_group	l1_logreg	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	clonal_group	linear_svm	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	clonal_group	random_forest	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	clonal_group	xgboost	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	leave_taxon_out	l1_logreg	274	116.0	0.9885	0.9853	0.9828	0.8354	26.0	2.0	26.0
+gene	leave_taxon_out	linear_svm	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	leave_taxon_out	random_forest	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	leave_taxon_out	xgboost	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	random	l1_logreg	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	random	linear_svm	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	random	random_forest	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	random	xgboost	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	clonal_group	l1_logreg	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	clonal_group	linear_svm	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	clonal_group	random_forest	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	clonal_group	xgboost	274	116.0	1.0	1.0	0.9828	1.0	0.0	2.0	0.0
+kmer	leave_taxon_out	l1_logreg	274	116.0	0.9846	0.979	0.9483	0.8734	20.0	6.0	20.0
+kmer	leave_taxon_out	linear_svm	274	116.0	0.9989	0.9983	0.0086	1.0	0.0	115.0	0.0
+kmer	leave_taxon_out	random_forest	274	116.0	0.9999	0.9999	0.9655	1.0	0.0	4.0	0.0
+kmer	leave_taxon_out	xgboost	274	116.0	0.6171	0.4825	0.0	1.0	0.0	116.0	0.0
+kmer	random	l1_logreg	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	random	linear_svm	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	random	random_forest	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+kmer	random	xgboost	274	116.0	1.0	1.0	1.0	1.0	0.0	0.0	0.0
+gene	external	l1_logreg	84	44.0	1.0	1.0	1.0	0.775	9.0	0.0	
+gene	external	random_forest	84	44.0	1.0	1.0	1.0	1.0	0.0	0.0	
+gene	external	xgboost	84	44.0	1.0	1.0	1.0	0.675	13.0	0.0	
+gene	external	linear_svm	84	44.0	1.0	1.0	1.0	1.0	0.0	0.0	
+kmer	external	l1_logreg	84	44.0	1.0	1.0	1.0	1.0	0.0	0.0	
+kmer	external	random_forest	84	44.0	1.0	1.0	1.0	1.0	0.0	0.0	
+kmer	external	xgboost	84	44.0	1.0	1.0	0.7955	1.0	0.0	9.0	
+kmer	external	linear_svm	84	44.0	1.0	1.0	1.0	1.0	0.0	0.0	
