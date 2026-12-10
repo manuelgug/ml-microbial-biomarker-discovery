@@ -1,74 +1,46 @@
 #!/usr/bin/env python3
-"""Draw the workflow as a metro map -> docs/img/metro_map.{png,svg}"""
+"""Workflow metro map -> docs/img/metro_map.{png,svg}. Stations mirror the processes in main.nf."""
 import os
-import matplotlib; matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch
+import sys
 
-BLUE, ORANGE, AQUA, VIOLET, GREY, TEXT, TEXT2 = "#257de0", "#f47230", "#00b894", "#6a4ce2", "#9c9c9c", "#191919", "#666666"
-LW = 7
-Y_K, Y_MAIN, Y_G, Y_EXT = 1.75, 0.0, -1.35, -2.6
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from metro import Metro  # noqa: E402
 
-fig, ax = plt.subplots(figsize=(20, 6.8))
-ax.set_xlim(-1.2, 18.2); ax.set_ylim(-4.5, 3.5); ax.axis("off")
+m = Metro({
+    "main": ("#2470d8", "discovery set → biomarkers → assays"),
+    "kmer": ("#7048e8", "k-mer features"),
+    "gene": ("#0ca678", "gene features"),
+    "ext":  ("#f2711c", "external hold-out (84 genomes)"),
+    "ref":  ("#868e96", "published assays"),
+})
+YK, YM, YG, YE = 0.0, 1.3, 2.6, 3.9
+YT = (YK + YE) / 2
 
+m.input("in", 0.0, YT, "assemblies.tsv", "358 genomes, 23 taxa\nNCBI Datasets")
+m.stop("qc", 2.7, YT, "QC & partition", "skani ANI · MLST\nclonal groups", fan_pad=1.0)
+m.stop("kmat", 6.4, YK, "k-mer matrix", "FracMinHash 31-mers\n54,818 patterns")
+m.stop("gmat", 6.4, YG, "Gene matrix", "MMseqs2 clusters\n4,020 patterns")
+m.hub("ml", 8.8, (YK, YE), "Leakage-aware ML", "4 models × 3 CV schemes\nclonal + leave-taxon-out")
+m.stop("rank", 11.2, YM, "Biomarker loci", "consensus SHAP rank\nmapped to EGD-e")
+m.stop("design", 13.6, YM, "qPCR design", "MAFFT consensus\nprimer3 TaqMan")
+m.input("refin", 13.6, YK, "reference_assays.tsv", "published hly · prfA", label="left")
+m.hub("pcr", 16.0, (YK, YE), "In-silico PCR", "BLAST + primer3 Tm\nall 358 genomes")
+m.hub("ev", 18.8, (YK, YE), "Evaluation", "discovery vs external\nsensitivity · FP")
+m.output("out", 21.0, YM, "selected_assays.tsv", "+ tables & figures")
 
-def line(x0, x1, y, c, ls="-"):
-    ax.plot([x0, x1], [y, y], c=c, lw=LW, solid_capstyle="round", ls=ls, zorder=1)
+m.route("kmer", ["in", "qc", "kmat", "ml"], YK)
+m.route("main", ["in", "qc", "ml", "rank", "design", "pcr", "ev", "out"], YM)
+m.route("gene", ["in", "qc", "gmat", "ml"], YG)
+m.route("ext", ["in", "qc", "ml", "pcr", "ev"], YE)
+m.route("ref", ["refin", "pcr", "ev"], YK)
 
+m.note(12.4, YE - 0.38, "held out: never used to train, rank or select", color="#c4520c")
 
-def station(x, y):
-    ax.add_patch(plt.Circle((x, y), 0.13, fc="white", ec=TEXT, lw=2, zorder=3))
-
-
-def pill(x, y0, y1, w=0.34):
-    ax.add_patch(FancyBboxPatch((x - w / 2, y0 - w / 2), w, (y1 - y0) + w, boxstyle=f"round,pad=0,rounding_size={w/2}",
-                                fc="white", ec=TEXT, lw=2, zorder=3))
-
-
-def label(x, y, title, tool, where="above"):
-    s = 1 if where == "above" else -1
-    va = "bottom" if where == "above" else "top"
-    ax.text(x, y + s * 0.72 if where == "above" else y - 0.32, title, ha="center", va=va, fontsize=10,
-            fontweight="bold", color=TEXT, zorder=4)
-    ax.text(x, y + 0.32 if where == "above" else y - 0.72, tool, ha="center", va=va, fontsize=8.3, color=TEXT2,
-            style="italic", zorder=4)
-
-
-X = dict(gen=0, qc=2.0, ml=8.0, rank=9.9, loci=11.7, design=13.5, pcr=15.3, ev=17.3)
-line(X["qc"], X["ml"], Y_K, VIOLET)
-line(X["gen"], X["ev"], Y_MAIN, BLUE)
-line(X["qc"], X["ml"], Y_G, AQUA)
-line(X["qc"], X["ev"], Y_EXT, ORANGE)
-
-station(X["gen"], Y_MAIN); label(X["gen"], Y_MAIN, "Genome collection", "NCBI Datasets · 358 genomes")
-pill(X["qc"], Y_EXT, Y_K); label(X["qc"], Y_EXT, "QC + partition", "skani ANI · clonal groups · lineages", "below")
-pill(X["ml"], Y_G, Y_K); label(X["ml"], Y_K, "Leakage-aware ML", "4 models × 3 CV schemes")
-for k, t, tool, w in [("rank", "Consensus ranking", "percentile rank · stability", "below"),
-                      ("loci", "Map to loci", "EGD-e · PCR-compatible filter", "above"),
-                      ("design", "qPCR design", "MAFFT consensus · primer3", "below")]:
-    station(X[k], Y_MAIN); label(X[k], Y_MAIN, t, tool, w)
-pill(X["pcr"], Y_EXT, Y_MAIN); label(X["pcr"], Y_MAIN, "In-silico PCR", "BLAST · NN Tm")
-pill(X["ev"], Y_EXT, Y_MAIN); label(X["ev"], Y_MAIN, "Evaluation", "discovery vs. external")
-for x, t, tool in [(3.9, "FracMinHash 31-mers", "1/100 of k-mer space"), (6.0, "Pattern collapse", "identical columns merged")]:
-    station(x, Y_K); label(x, Y_K, t, tool)
-for x, t, tool in [(3.9, "Pan-genome", "MMseqs2 on PGAP CDS"), (6.0, "Gene presence", "pattern collapse")]:
-    station(x, Y_G); label(x, Y_G, t, tool, "below")
-station(9.9, Y_EXT); label(9.9, Y_EXT, "External set — never seen by models or ranking",
-                           "held-out clones · unseen lineages III/IV · unseen species", "below")
-
-for x0, x1, name in [(-1.0, 2.9, "1 · Genomes & partition"), (3.1, 8.6, "2 · Features & ML"),
-                     (9.0, 12.4, "3 · Biomarker → locus"), (12.7, 16.1, "4 · Assay design & in-silico PCR"),
-                     (16.4, 18.0, "5 · Validation")]:
-    ax.plot([x0, x1], [-3.85, -3.85], c="#cccccc", lw=1.2)
-    ax.text((x0 + x1) / 2, -3.98, name, ha="center", va="top", fontsize=9, color=TEXT2, fontweight="bold")
-
-for i, (c, t) in enumerate([(BLUE, "discovery path"), (VIOLET, "k-mer features"), (AQUA, "gene features"),
-                            (ORANGE, "external validation")]):
-    ax.plot([9.2 + i * 2.2, 9.6 + i * 2.2], [3.2, 3.2], c=c, lw=LW, solid_capstyle="round")
-    ax.text(9.75 + i * 2.2, 3.2, t, va="center", fontsize=9, color=TEXT)
+m.phase(-1.3, 4.3, "1 · Genomes")
+m.phase(4.3, 10.0, "2 · Features & ML")
+m.phase(10.0, 14.8, "3 · Biomarker → assay")
+m.phase(14.8, 22.4, "4 · In-silico validation")
 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "img")
 os.makedirs(out, exist_ok=True)
-for ext in ("png", "svg"):
-    fig.savefig(os.path.join(out, f"metro_map.{ext}"), dpi=200, bbox_inches="tight", facecolor="white")
+m.render(os.path.join(out, "metro_map"))

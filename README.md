@@ -39,6 +39,7 @@ not a diagnostic target, though. Two questions matter for assay development:
 | **Best candidates** | **lmo0412** and **lmo0824** assays: **160/160** Lm (incl. 9/9 unseen lineage III) and **0/198** non-targets, versus *prfA* (159/160, 0 FP) and *hly* (160/160, but 5/50 *L. innocua*) |
 
 ![workflow](docs/img/metro_map.png)
+*How to read it: left to right, coloured lines are data streams and white stations are pipeline steps (tool or key setting underneath). Tall stations are where streams merge or split; grey and green boxes are input and output files.*
 
 ## 1 · What the models learned, and where they fail
 
